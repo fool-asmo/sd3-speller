@@ -1,0 +1,14 @@
+{
+  "commit": "2db8c2025d597d9a93242d04dc3580ebf35ccb17",
+  "device": "NVIDIA A40",
+  "torch": "2.15.0+cu132",
+  "diffusers": "0.43.0",
+  "transformers": "5.26.0",
+  "images": 600,
+  "last_run": {
+    "new_images": 600,
+    "batch_size": 8,
+    "seconds": 1250.4,
+    "peak_vram_gb": 20.14
+  }
+}

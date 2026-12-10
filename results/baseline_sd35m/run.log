@@ -1,0 +1,17 @@
+07:27:55 watchdog: pod removes itself after 5h
+07:27:55 setup: clone and install
+07:28:54 commit 2db8c20 | 2.15.0+cu132 NVIDIA A40
+07:28:54 access to model: ok
+07:30:05 model downloaded in 15s, 16G
+08:06:25 generated s40 g4.5: 600 images in 2180s, peak VRAM 20.14 GB
+08:15:14 scored s40 g4.5
+08:27:44 generated s20 g4.5: 600 images in 1279s, peak VRAM 20.14 GB
+08:36:22 scored s20 g4.5
+08:41:14 generated s10 g4.5: 600 images in 810s, peak VRAM 20.14 GB
+08:49:17 scored s10 g4.5
+09:02:52 generated s40 g1.0: 600 images in 1297s, peak VRAM 20.09 GB
+09:09:05 scored s40 g1.0
+09:15:46 generated s20 g1.0: 600 images in 774s, peak VRAM 20.09 GB
+09:22:04 scored s20 g1.0
+09:24:51 generated s10 g1.0: 600 images in 545s, peak VRAM 20.09 GB
+09:29:53 scored s10 g1.0
