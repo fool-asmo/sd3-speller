@@ -77,3 +77,19 @@ def test_a_run_cannot_be_continued_with_another_config(tmp_path):
     assert len(read_manifest(tmp_path)) == 2
 
     assert generate(GenConfig(steps=10, size=32, batch_size=1), prompts, tmp_path, FakePipe()) == 2
+
+
+def test_base_and_adapter_images_cannot_share_a_folder(tmp_path):
+    prompts = build_suite("test", 4, seed=0)
+    generate(GenConfig(size=32), prompts[:2], tmp_path / "base", FakePipe())
+    saved = json.loads((tmp_path / "base" / "config.json").read_text())
+    assert "adapter" not in saved
+
+    with pytest.raises(ValueError, match="was started with"):
+        generate(GenConfig(size=32, adapter="abc"), prompts, tmp_path / "base", FakePipe())
+
+    generate(GenConfig(size=32, adapter="abc"), prompts[:2], tmp_path / "tuned", FakePipe())
+    with pytest.raises(ValueError, match="was started with"):
+        generate(GenConfig(size=32), prompts, tmp_path / "tuned", FakePipe())
+    with pytest.raises(ValueError, match="was started with"):
+        generate(GenConfig(size=32, adapter="abd"), prompts, tmp_path / "tuned", FakePipe())

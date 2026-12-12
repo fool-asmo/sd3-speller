@@ -13,6 +13,7 @@ dependencies = [
     "diffusers",
     "transformers",
     "accelerate",
+    "peft",
     "sentencepiece",
     "protobuf",
     "numpy<2",

@@ -25,6 +25,8 @@ class GenConfig:
         size: Image height and width in pixels.
         seed: Base seed, combined with the prompt id for each image.
         batch_size: Images generated per pipeline call.
+        adapter: SHA-256 of the LoRA weights loaded into the transformer,
+            None for the base model.
     """
 
     model: str = "stabilityai/stable-diffusion-3.5-medium"
@@ -33,6 +35,7 @@ class GenConfig:
     size: int = 512
     seed: int = 0
     batch_size: int = 4
+    adapter: str | None = None
 
 
 def prompt_seed(seed: int, prompt_id: str) -> int:
@@ -49,18 +52,22 @@ def prompt_seed(seed: int, prompt_id: str) -> int:
     return int.from_bytes(digest[:4], "big")
 
 
-def load_pipeline(config: GenConfig, device: str) -> DiffusionPipeline:
+def load_pipeline(config: GenConfig, device: str, lora: Path | None = None) -> DiffusionPipeline:
     """Load the diffusers pipeline and move it to the device.
 
     Args:
         config: Run settings.
         device: "cuda" or "cpu". Half precision is used on GPU.
+        lora: LoRA weights to load into the transformer. They are not
+            merged: in half precision a small update would be rounded away.
 
     Returns:
         The pipeline, with the progress bar turned off.
     """
     dtype = torch.float16 if device == "cuda" else torch.float32
-    pipe = DiffusionPipeline.from_pretrained(config.model, torch_dtype=dtype)
+    pipe = DiffusionPipeline.from_pretrained(config.model, dtype=dtype)
+    if lora is not None:
+        pipe.load_lora_weights(lora)
     pipe.set_progress_bar_config(disable=True)
     return pipe.to(device)
 
@@ -91,7 +98,11 @@ def check_config(config: GenConfig, out_dir: Path) -> None:
         ValueError: The folder was started with different settings. Only
             batch_size is allowed to change.
     """
-    wanted = {key: value for key, value in asdict(config).items() if key != "batch_size"}
+    wanted = {
+        key: value
+        for key, value in asdict(config).items()
+        if key != "batch_size" and value is not None
+    }
     path = Path(out_dir) / "config.json"
     if path.exists():
         saved = json.loads(path.read_text(encoding="utf-8"))
@@ -184,6 +195,7 @@ def main(argv: Sequence[str] | None = None) -> None:
     parser.add_argument("--size", type=int, default=GenConfig.size)
     parser.add_argument("--seed", type=int, default=GenConfig.seed)
     parser.add_argument("--batch-size", type=int, default=GenConfig.batch_size)
+    parser.add_argument("--lora", type=Path, help="LoRA weights to load into the transformer")
     parser.add_argument("--limit", type=int, help="only the first N prompts")
     parser.add_argument("--device", help="cuda or cpu, default: cuda if there is one")
     args = parser.parse_args(argv)
@@ -196,8 +208,9 @@ def main(argv: Sequence[str] | None = None) -> None:
         size=args.size,
         seed=args.seed,
         batch_size=args.batch_size,
+        adapter=hashlib.sha256(args.lora.read_bytes()).hexdigest() if args.lora else None,
     )
-    pipe = load_pipeline(config, device)
+    pipe = load_pipeline(config, device, args.lora)
     on_gpu = device == "cuda"
     if on_gpu:
         torch.cuda.reset_peak_memory_stats()
