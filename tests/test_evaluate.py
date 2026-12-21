@@ -3,7 +3,14 @@ from types import SimpleNamespace
 import pytest
 from PIL import Image
 
-from sd3_speller.evaluate import METRICS, bootstrap_ci, read_scores, score_run, summarize
+from sd3_speller.evaluate import (
+    METRICS,
+    bootstrap_ci,
+    paired_change,
+    read_scores,
+    score_run,
+    summarize,
+)
 from sd3_speller.generate import GenConfig, generate, read_manifest
 from sd3_speller.prompts import build_suite
 
@@ -91,3 +98,21 @@ def test_bootstrap_ci_brackets_the_mean():
     assert 0.55 < low and high < 0.85
     assert bootstrap_ci(values) == (low, high)
     assert bootstrap_ci([1.0] * 20) == (1.0, 1.0)
+
+
+def test_paired_change_takes_the_error_from_the_differences():
+    before = [0.0, 0.4, 0.8, 0.2]
+    after = [0.1, 0.7, 0.9, 0.5]
+    result = paired_change(before, after)
+    assert result["before"] == pytest.approx(0.35) and result["after"] == pytest.approx(0.55)
+    assert result["change"] == pytest.approx(0.2)
+    assert result["error"] == pytest.approx(0.11547 / 2, abs=1e-5)
+    assert result["z"] == pytest.approx(result["change"] / result["error"])
+    assert paired_change(before, before)["z"] == 0.0
+
+
+def test_paired_change_needs_the_same_prompts():
+    with pytest.raises(ValueError):
+        paired_change([0.1, 0.2], [0.1, 0.2, 0.3])
+    with pytest.raises(ValueError):
+        paired_change([0.1], [0.2])

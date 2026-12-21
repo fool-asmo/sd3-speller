@@ -84,6 +84,39 @@ def bootstrap_ci(
     return float(low), float(high)
 
 
+def paired_change(before: Sequence[float], after: Sequence[float]) -> dict[str, float]:
+    """Change of a metric between two runs on the same prompts.
+
+    The error comes from the per-prompt differences, so what the two runs
+    share, the prompt and the seed, does not count as noise.
+
+    Args:
+        before: Metric per prompt in the first run.
+        after: Metric per prompt in the second run, in the same order.
+
+    Returns:
+        "before" and "after" are the two means, "change" is the mean
+        difference, "error" is its standard error and "z" is their ratio,
+        0 when every difference is the same.
+
+    Raises:
+        ValueError: The runs have different lengths or fewer than two prompts.
+    """
+    if len(before) != len(after) or len(before) < 2:
+        raise ValueError(f"need two runs of the same length, got {len(before)} and {len(after)}")
+    first, second = np.asarray(before, dtype=float), np.asarray(after, dtype=float)
+    differences = second - first
+    change = float(differences.mean())
+    error = float(differences.std(ddof=1) / np.sqrt(len(differences)))
+    return {
+        "before": float(first.mean()),
+        "after": float(second.mean()),
+        "change": change,
+        "error": error,
+        "z": change / error if error > 0 else 0.0,
+    }
+
+
 def summarize(
     manifest: Sequence[dict], scores: Sequence[dict], gpu_price: float | None = None
 ) -> dict:
