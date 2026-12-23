@@ -1,0 +1,402 @@
+{
+  "images": 600,
+  "judges": {
+    "easyocr": {
+      "all": {
+        "n": 600,
+        "official": {
+          "mean": 0.588,
+          "low": 0.5573,
+          "high": 0.6159
+        },
+        "aligned": {
+          "mean": 0.7054,
+          "low": 0.6846,
+          "high": 0.7248
+        },
+        "exact_match": {
+          "mean": 0.195,
+          "low": 0.165,
+          "high": 0.225
+        },
+        "char_error_rate": {
+          "mean": 1.7609,
+          "low": 1.3569,
+          "high": 2.2743
+        },
+        "word_accuracy": {
+          "mean": 0.3385,
+          "low": 0.3099,
+          "high": 0.369
+        }
+      },
+      "length=short": {
+        "n": 201,
+        "official": {
+          "mean": 0.711,
+          "low": 0.6589,
+          "high": 0.7576
+        },
+        "aligned": {
+          "mean": 0.7895,
+          "low": 0.7507,
+          "high": 0.8255
+        },
+        "exact_match": {
+          "mean": 0.408,
+          "low": 0.3433,
+          "high": 0.4726
+        },
+        "char_error_rate": {
+          "mean": 2.8795,
+          "low": 1.7969,
+          "high": 4.1038
+        },
+        "word_accuracy": {
+          "mean": 0.403,
+          "low": 0.3383,
+          "high": 0.4677
+        }
+      },
+      "length=medium": {
+        "n": 201,
+        "official": {
+          "mean": 0.5717,
+          "low": 0.52,
+          "high": 0.6243
+        },
+        "aligned": {
+          "mean": 0.715,
+          "low": 0.68,
+          "high": 0.7488
+        },
+        "exact_match": {
+          "mean": 0.1592,
+          "low": 0.1095,
+          "high": 0.2091
+        },
+        "char_error_rate": {
+          "mean": 1.5264,
+          "low": 1.0199,
+          "high": 2.0882
+        },
+        "word_accuracy": {
+          "mean": 0.3549,
+          "low": 0.301,
+          "high": 0.4046
+        }
+      },
+      "length=long": {
+        "n": 198,
+        "official": {
+          "mean": 0.4795,
+          "low": 0.4402,
+          "high": 0.5175
+        },
+        "aligned": {
+          "mean": 0.6104,
+          "low": 0.5816,
+          "high": 0.6387
+        },
+        "exact_match": {
+          "mean": 0.0152,
+          "low": 0.0,
+          "high": 0.0354
+        },
+        "char_error_rate": {
+          "mean": 0.8635,
+          "low": 0.7116,
+          "high": 1.0425
+        },
+        "word_accuracy": {
+          "mean": 0.2564,
+          "low": 0.2195,
+          "high": 0.2966
+        }
+      },
+      "casing=lower": {
+        "n": 200,
+        "official": {
+          "mean": 0.5805,
+          "low": 0.5323,
+          "high": 0.6294
+        },
+        "aligned": {
+          "mean": 0.698,
+          "low": 0.6616,
+          "high": 0.7353
+        },
+        "exact_match": {
+          "mean": 0.215,
+          "low": 0.16,
+          "high": 0.27
+        },
+        "char_error_rate": {
+          "mean": 1.1626,
+          "low": 0.7818,
+          "high": 1.5838
+        },
+        "word_accuracy": {
+          "mean": 0.3465,
+          "low": 0.2945,
+          "high": 0.4009
+        }
+      },
+      "casing=title": {
+        "n": 200,
+        "official": {
+          "mean": 0.5761,
+          "low": 0.5293,
+          "high": 0.6235
+        },
+        "aligned": {
+          "mean": 0.6851,
+          "low": 0.6476,
+          "high": 0.7208
+        },
+        "exact_match": {
+          "mean": 0.15,
+          "low": 0.1,
+          "high": 0.1951
+        },
+        "char_error_rate": {
+          "mean": 2.2046,
+          "low": 1.3692,
+          "high": 3.3652
+        },
+        "word_accuracy": {
+          "mean": 0.2843,
+          "low": 0.2314,
+          "high": 0.3344
+        }
+      },
+      "casing=upper": {
+        "n": 200,
+        "official": {
+          "mean": 0.6073,
+          "low": 0.5564,
+          "high": 0.6583
+        },
+        "aligned": {
+          "mean": 0.7333,
+          "low": 0.6983,
+          "high": 0.7656
+        },
+        "exact_match": {
+          "mean": 0.22,
+          "low": 0.16,
+          "high": 0.275
+        },
+        "char_error_rate": {
+          "mean": 1.9156,
+          "low": 1.1732,
+          "high": 2.8559
+        },
+        "word_accuracy": {
+          "mean": 0.3847,
+          "low": 0.3288,
+          "high": 0.4363
+        }
+      }
+    },
+    "paddle": {
+      "all": {
+        "n": 600,
+        "official": {
+          "mean": 0.66,
+          "low": 0.6314,
+          "high": 0.6871
+        },
+        "aligned": {
+          "mean": 0.7463,
+          "low": 0.724,
+          "high": 0.7667
+        },
+        "exact_match": {
+          "mean": 0.2317,
+          "low": 0.2,
+          "high": 0.2633
+        },
+        "char_error_rate": {
+          "mean": 1.3343,
+          "low": 1.0346,
+          "high": 1.7042
+        },
+        "word_accuracy": {
+          "mean": 0.3987,
+          "low": 0.3666,
+          "high": 0.4309
+        }
+      },
+      "length=short": {
+        "n": 201,
+        "official": {
+          "mean": 0.7483,
+          "low": 0.695,
+          "high": 0.7956
+        },
+        "aligned": {
+          "mean": 0.791,
+          "low": 0.7452,
+          "high": 0.8315
+        },
+        "exact_match": {
+          "mean": 0.4577,
+          "low": 0.3881,
+          "high": 0.5224
+        },
+        "char_error_rate": {
+          "mean": 2.1977,
+          "low": 1.3439,
+          "high": 3.1173
+        },
+        "word_accuracy": {
+          "mean": 0.4527,
+          "low": 0.3831,
+          "high": 0.5174
+        }
+      },
+      "length=medium": {
+        "n": 201,
+        "official": {
+          "mean": 0.6716,
+          "low": 0.6239,
+          "high": 0.7198
+        },
+        "aligned": {
+          "mean": 0.7807,
+          "low": 0.747,
+          "high": 0.8106
+        },
+        "exact_match": {
+          "mean": 0.209,
+          "low": 0.1493,
+          "high": 0.2637
+        },
+        "char_error_rate": {
+          "mean": 1.0628,
+          "low": 0.733,
+          "high": 1.4319
+        },
+        "word_accuracy": {
+          "mean": 0.4262,
+          "low": 0.3715,
+          "high": 0.4793
+        }
+      },
+      "length=long": {
+        "n": 198,
+        "official": {
+          "mean": 0.5585,
+          "low": 0.519,
+          "high": 0.5979
+        },
+        "aligned": {
+          "mean": 0.6658,
+          "low": 0.6369,
+          "high": 0.6955
+        },
+        "exact_match": {
+          "mean": 0.0253,
+          "low": 0.0051,
+          "high": 0.0505
+        },
+        "char_error_rate": {
+          "mean": 0.7335,
+          "low": 0.6017,
+          "high": 0.8839
+        },
+        "word_accuracy": {
+          "mean": 0.316,
+          "low": 0.279,
+          "high": 0.3561
+        }
+      },
+      "casing=lower": {
+        "n": 200,
+        "official": {
+          "mean": 0.6475,
+          "low": 0.5992,
+          "high": 0.6951
+        },
+        "aligned": {
+          "mean": 0.7284,
+          "low": 0.6917,
+          "high": 0.7644
+        },
+        "exact_match": {
+          "mean": 0.21,
+          "low": 0.155,
+          "high": 0.265
+        },
+        "char_error_rate": {
+          "mean": 0.9609,
+          "low": 0.6477,
+          "high": 1.3263
+        },
+        "word_accuracy": {
+          "mean": 0.3583,
+          "low": 0.3057,
+          "high": 0.4145
+        }
+      },
+      "casing=title": {
+        "n": 200,
+        "official": {
+          "mean": 0.6541,
+          "low": 0.6049,
+          "high": 0.6977
+        },
+        "aligned": {
+          "mean": 0.7374,
+          "low": 0.698,
+          "high": 0.7741
+        },
+        "exact_match": {
+          "mean": 0.18,
+          "low": 0.1299,
+          "high": 0.23
+        },
+        "char_error_rate": {
+          "mean": 1.6774,
+          "low": 1.073,
+          "high": 2.4464
+        },
+        "word_accuracy": {
+          "mean": 0.3533,
+          "low": 0.3009,
+          "high": 0.4067
+        }
+      },
+      "casing=upper": {
+        "n": 200,
+        "official": {
+          "mean": 0.6783,
+          "low": 0.6285,
+          "high": 0.724
+        },
+        "aligned": {
+          "mean": 0.773,
+          "low": 0.7386,
+          "high": 0.806
+        },
+        "exact_match": {
+          "mean": 0.305,
+          "low": 0.24,
+          "high": 0.37
+        },
+        "char_error_rate": {
+          "mean": 1.3647,
+          "low": 0.8625,
+          "high": 2.0133
+        },
+        "word_accuracy": {
+          "mean": 0.4845,
+          "low": 0.4265,
+          "high": 0.5368
+        }
+      }
+    }
+  },
+  "seconds_per_image": 2.358
+}

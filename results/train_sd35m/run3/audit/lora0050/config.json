@@ -1,0 +1,8 @@
+{
+  "model": "stabilityai/stable-diffusion-3.5-medium",
+  "steps": 20,
+  "guidance": 4.5,
+  "size": 512,
+  "seed": 0,
+  "adapter": "291424ed62e4bf5fb693e6d0a2de20e64ee05f5a495eed846a58b9372f3fbafb"
+}

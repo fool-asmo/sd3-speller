@@ -1,0 +1,23 @@
+{
+  "model": "stabilityai/stable-diffusion-3.5-medium",
+  "steps": 10,
+  "train_steps": 9,
+  "guidance": 4.5,
+  "size": 512,
+  "noise_level": 0.7,
+  "groups": 8,
+  "group_size": 8,
+  "batch_size": 2,
+  "updates_per_epoch": 2,
+  "learning_rate": 0.0003,
+  "clip": 0.0001,
+  "advantage_clip": 5.0,
+  "beta": 0.04,
+  "lora_rank": 32,
+  "lora_alpha": 64,
+  "epochs": 40,
+  "eval_every": 20,
+  "eval_steps": 20,
+  "seed": 0,
+  "commit": "2bbdd01d0062e479822fdd4050fd0434d0270e03"
+}
