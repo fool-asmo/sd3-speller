@@ -1,0 +1,17 @@
+02:43:47 watchdog: pod stops itself after 7h, files stay on the volume
+02:43:47 setup: clone and install
+02:44:59 overlay of uncommitted files applied: c84c6abb5cee1992
+02:45:04 commit 2bbdd01 | 2.15.0+cu132 NVIDIA RTX A5000 | 96 cpu
+02:45:25 model downloaded in 20s
+02:48:35 smoke: exit 0 in 190s
+{"epoch": 0, "eval": {"easyocr": {"reward": 0.0, "exact": 0.0}, "paddle": {"reward": 0.0, "exact": 0.0}}, "reward": 1.0, "rewards": [[1.0, 1.0]], "images": 2, "sample_seconds": 3.4, "update_seconds": 1.4, "loss": 0.0, "kl": 0.0, "clipped": 0.0, "on_policy_error": 0.0, "grad_norm": 0.0, "adapter_size": 0.0, "elapsed_seconds": 21.2, "peak_vram_gb": 18.03}
+{"epoch": 1, "eval": {"easyocr": {"reward": 0.0, "exact": 0.0}, "paddle": {"reward": 0.0, "exact": 0.0}}, "elapsed_seconds": 36.5, "peak_vram_gb": 18.22}
+07:34:49 main: exit 0 in 17168s
+epoch 30: 0.5198
+epoch 60: 0.6495
+epoch 90: 0.6562
+epoch 120: 0.6877
+07:34:49 adapter for the audit, the latest one within 0.03 of the best evaluation: 0120
+08:04:38 audit lora0120: exit 0 in 1789s
+08:05:39 audit base: the first 16 images are the same as in the earlier audit, not repeated
+08:05:47 packed: results 174K, adapters 5

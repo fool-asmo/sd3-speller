@@ -1,0 +1,14 @@
+{
+  "commit": "2bbdd01d0062e479822fdd4050fd0434d0270e03",
+  "device": "NVIDIA RTX A5000",
+  "torch": "2.15.0+cu132",
+  "diffusers": "0.43.0",
+  "transformers": "5.26.0",
+  "images": 600,
+  "last_run": {
+    "new_images": 600,
+    "batch_size": 8,
+    "seconds": 1483.7,
+    "peak_vram_gb": 20.17
+  }
+}

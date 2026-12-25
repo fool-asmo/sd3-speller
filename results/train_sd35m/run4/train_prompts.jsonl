@@ -1,0 +1,960 @@
+{"epoch": 0, "prompt": "A wooden signpost in a forest with the words \"harbor\" carved into it", "target": "harbor"}
+{"epoch": 0, "prompt": "A street billboard that reads \"Bamboo\" against a blue sky", "target": "Bamboo"}
+{"epoch": 0, "prompt": "A cardboard box with \"SILVER\" stamped on the side", "target": "SILVER"}
+{"epoch": 0, "prompt": "A white t-shirt with \"umber 697 quick\" printed across the chest", "target": "umber 697 quick"}
+{"epoch": 0, "prompt": "A glass bottle with a paper label that says \"Planet Farm\"", "target": "Planet Farm"}
+{"epoch": 0, "prompt": "A vintage postcard with \"ZEBRA GLOBE\" printed along the top", "target": "ZEBRA GLOBE"}
+{"epoch": 0, "prompt": "A whiteboard in an office with \"yarn ladder lantern opera daisy\" written in blue marker", "target": "yarn ladder lantern opera daisy"}
+{"epoch": 0, "prompt": "A vintage postcard with \"Ginger Atlas Wind Napkin Vivid Maple\" printed along the top", "target": "Ginger Atlas Wind Napkin Vivid Maple"}
+{"epoch": 1, "prompt": "A protest banner held by a crowd that reads \"wharf\"", "target": "wharf"}
+{"epoch": 1, "prompt": "A laptop with a sticker that reads \"News\" on its lid", "target": "News"}
+{"epoch": 1, "prompt": "A street billboard that reads \"RED\" against a blue sky", "target": "RED"}
+{"epoch": 1, "prompt": "A road sign beside a highway that says \"yarn wheat zenith\"", "target": "yarn wheat zenith"}
+{"epoch": 1, "prompt": "Graffiti on a brick wall spelling \"Vapor 141\"", "target": "Vapor 141"}
+{"epoch": 1, "prompt": "A neon sign that says \"ISLAND ACORN\" above a diner at night", "target": "ISLAND ACORN"}
+{"epoch": 1, "prompt": "A movie poster with the title \"joker dolphin royal yogurt\" in bold letters", "target": "joker dolphin royal yogurt"}
+{"epoch": 1, "prompt": "A whiteboard in an office with \"Shop Bakery Anchor Trail Dragon\" written in blue marker", "target": "Shop Bakery Anchor Trail Dragon"}
+{"epoch": 2, "prompt": "A road sign beside a highway that says \"lilac\"", "target": "lilac"}
+{"epoch": 2, "prompt": "A storefront window with \"Glacier\" painted on the glass", "target": "Glacier"}
+{"epoch": 2, "prompt": "A baseball cap embroidered with \"HEART\"", "target": "HEART"}
+{"epoch": 2, "prompt": "A wooden door with a brass plate engraved with \"rocket 910 koala\"", "target": "rocket 910 koala"}
+{"epoch": 2, "prompt": "A street billboard that reads \"Usher Bloom 113\" against a blue sky", "target": "Usher Bloom 113"}
+{"epoch": 2, "prompt": "A wooden door with a brass plate engraved with \"LIGHT TREE QUOTA\"", "target": "LIGHT TREE QUOTA"}
+{"epoch": 2, "prompt": "A wooden door with a brass plate engraved with \"bridge farm metro velvet\"", "target": "bridge farm metro velvet"}
+{"epoch": 2, "prompt": "A wooden signpost in a forest with the words \"261 Farm Ridge Heron Harbor Willow\" carved into it", "target": "261 Farm Ridge Heron Harbor Willow"}
+{"epoch": 3, "prompt": "A coffee mug on a desk with \"eagle\" printed on its side", "target": "eagle"}
+{"epoch": 3, "prompt": "Graffiti on a brick wall spelling \"Bakery\"", "target": "Bakery"}
+{"epoch": 3, "prompt": "A road sign beside a highway that says \"TIGER\"", "target": "TIGER"}
+{"epoch": 3, "prompt": "A food truck with \"49 token zone\" painted on its side", "target": "49 token zone"}
+{"epoch": 3, "prompt": "A cardboard box with \"Dragon Index Party\" stamped on the side", "target": "Dragon Index Party"}
+{"epoch": 3, "prompt": "A chalkboard in a classroom with \"DESERT VAPOR\" written in white chalk", "target": "DESERT VAPOR"}
+{"epoch": 3, "prompt": "A white t-shirt with \"east noodle lake globe violet flint\" printed across the chest", "target": "east noodle lake globe violet flint"}
+{"epoch": 3, "prompt": "A laptop with a sticker that reads \"Drift Star Grain Mirth\" on its lid", "target": "Drift Star Grain Mirth"}
+{"epoch": 4, "prompt": "A hardcover book lying on a table with the title \"time\" on its cover", "target": "time"}
+{"epoch": 4, "prompt": "A baseball cap embroidered with \"Quay\"", "target": "Quay"}
+{"epoch": 4, "prompt": "A whiteboard in an office with \"CACTUS\" written in blue marker", "target": "CACTUS"}
+{"epoch": 4, "prompt": "A neon sign that says \"sunset engine maple\" above a diner at night", "target": "sunset engine maple"}
+{"epoch": 4, "prompt": "A movie poster with the title \"Walnut Tree Acorn\" in bold letters", "target": "Walnut Tree Acorn"}
+{"epoch": 4, "prompt": "A food truck with \"QUIET BLOOM\" painted on its side", "target": "QUIET BLOOM"}
+{"epoch": 4, "prompt": "A coffee mug on a desk with \"token pine home fire 158\" printed on its side", "target": "token pine home fire 158"}
+{"epoch": 4, "prompt": "A newspaper front page with the headline \"Wharf Shop Candle Urchin\"", "target": "Wharf Shop Candle Urchin"}
+{"epoch": 5, "prompt": "A white t-shirt with \"park\" printed across the chest", "target": "park"}
+{"epoch": 5, "prompt": "A chalkboard in a classroom with \"Bloom\" written in white chalk", "target": "Bloom"}
+{"epoch": 5, "prompt": "A vintage postcard with \"ANCHOR\" printed along the top", "target": "ANCHOR"}
+{"epoch": 5, "prompt": "A white t-shirt with \"storm metro\" printed across the chest", "target": "storm metro"}
+{"epoch": 5, "prompt": "A wooden door with a brass plate engraved with \"Mango Cafe\"", "target": "Mango Cafe"}
+{"epoch": 5, "prompt": "A laptop with a sticker that reads \"LUNAR 927\" on its lid", "target": "LUNAR 927"}
+{"epoch": 5, "prompt": "Graffiti on a brick wall spelling \"velvet thunder nest candle\"", "target": "velvet thunder nest candle"}
+{"epoch": 5, "prompt": "A glass bottle with a paper label that says \"Acorn Ultra Tree Fish\"", "target": "Acorn Ultra Tree Fish"}
+{"epoch": 6, "prompt": "A movie poster with the title \"salon\" in bold letters", "target": "salon"}
+{"epoch": 6, "prompt": "A handwritten sticky note on a fridge that says \"Young\"", "target": "Young"}
+{"epoch": 6, "prompt": "A road sign beside a highway that says \"UNITY\"", "target": "UNITY"}
+{"epoch": 6, "prompt": "A vintage postcard with \"ember open\" printed along the top", "target": "ember open"}
+{"epoch": 6, "prompt": "A cardboard box with \"Valley Wave\" stamped on the side", "target": "Valley Wave"}
+{"epoch": 6, "prompt": "Graffiti on a brick wall spelling \"NECTAR KETTLE RED\"", "target": "NECTAR KETTLE RED"}
+{"epoch": 6, "prompt": "A wooden signpost in a forest with the words \"apple party grape kettle rain kitten\" carved into it", "target": "apple party grape kettle rain kitten"}
+{"epoch": 6, "prompt": "A handwritten sticky note on a fridge that says \"741 Unity Market Quiet Sunny Planet\"", "target": "741 Unity Market Quiet Sunny Planet"}
+{"epoch": 7, "prompt": "A vintage postcard with \"magic\" printed along the top", "target": "magic"}
+{"epoch": 7, "prompt": "A hardcover book lying on a table with the title \"Earth\" on its cover", "target": "Earth"}
+{"epoch": 7, "prompt": "A handwritten sticky note on a fridge that says \"DAISY\"", "target": "DAISY"}
+{"epoch": 7, "prompt": "A subway station wall with a tiled sign reading \"824 pencil star\"", "target": "824 pencil star"}
+{"epoch": 7, "prompt": "A food truck with \"Jungle Quiver Umber\" painted on its side", "target": "Jungle Quiver Umber"}
+{"epoch": 7, "prompt": "A road sign beside a highway that says \"FREE FERRY CINEMA\"", "target": "FREE FERRY CINEMA"}
+{"epoch": 7, "prompt": "A food truck with \"opera token guitar drift tower\" painted on its side", "target": "opera token guitar drift tower"}
+{"epoch": 7, "prompt": "A neon sign that says \"Cinema Bistro Sonic Beacon\" above a diner at night", "target": "Cinema Bistro Sonic Beacon"}
+{"epoch": 8, "prompt": "A protest banner held by a crowd that reads \"cloud\"", "target": "cloud"}
+{"epoch": 8, "prompt": "A coffee mug on a desk with \"Glacier\" printed on its side", "target": "Glacier"}
+{"epoch": 8, "prompt": "A hardcover book lying on a table with the title \"TEAM\" on its cover", "target": "TEAM"}
+{"epoch": 8, "prompt": "A movie poster with the title \"quest shop urchin\" in bold letters", "target": "quest shop urchin"}
+{"epoch": 8, "prompt": "A wooden door with a brass plate engraved with \"Delta Red Yield\"", "target": "Delta Red Yield"}
+{"epoch": 8, "prompt": "A birthday cake with \"FROST SALMON\" written in icing", "target": "FROST SALMON"}
+{"epoch": 8, "prompt": "A wooden door with a brass plate engraved with \"ocean 406 pixel button\"", "target": "ocean 406 pixel button"}
+{"epoch": 8, "prompt": "A baseball cap embroidered with \"Shop Valley Plaza Yellow Gleam Guitar\"", "target": "Shop Valley Plaza Yellow Gleam Guitar"}
+{"epoch": 9, "prompt": "A neon sign that says \"heart\" above a diner at night", "target": "heart"}
+{"epoch": 9, "prompt": "A laptop with a sticker that reads \"Reef\" on its lid", "target": "Reef"}
+{"epoch": 9, "prompt": "A wooden door with a brass plate engraved with \"RIBBON\"", "target": "RIBBON"}
+{"epoch": 9, "prompt": "A street billboard that reads \"cloud shop\" against a blue sky", "target": "cloud shop"}
+{"epoch": 9, "prompt": "A wooden signpost in a forest with the words \"Parrot Royal Ginger\" carved into it", "target": "Parrot Royal Ginger"}
+{"epoch": 9, "prompt": "A neon sign that says \"BLUE JUNGLE\" above a diner at night", "target": "BLUE JUNGLE"}
+{"epoch": 9, "prompt": "A whiteboard in an office with \"ridge bridge vista mist grape party\" written in blue marker", "target": "ridge bridge vista mist grape party"}
+{"epoch": 9, "prompt": "A glass bottle with a paper label that says \"Club Diner Bistro Rain\"", "target": "Club Diner Bistro Rain"}
+{"epoch": 10, "prompt": "A protest banner held by a crowd that reads \"north\"", "target": "north"}
+{"epoch": 10, "prompt": "A white t-shirt with \"Vine\" printed across the chest", "target": "Vine"}
+{"epoch": 10, "prompt": "A glass bottle with a paper label that says \"CABIN\"", "target": "CABIN"}
+{"epoch": 10, "prompt": "A white t-shirt with \"light inlet\" printed across the chest", "target": "light inlet"}
+{"epoch": 10, "prompt": "A baseball cap embroidered with \"Storm Slate\"", "target": "Storm Slate"}
+{"epoch": 10, "prompt": "A road sign beside a highway that says \"PARK BAKERY\"", "target": "PARK BAKERY"}
+{"epoch": 10, "prompt": "A vintage postcard with \"arrow hammer quay diner\" printed along the top", "target": "arrow hammer quay diner"}
+{"epoch": 10, "prompt": "A white t-shirt with \"Light Heart Tree Joker Beacon\" printed across the chest", "target": "Light Heart Tree Joker Beacon"}
+{"epoch": 11, "prompt": "A vintage postcard with \"book\" printed along the top", "target": "book"}
+{"epoch": 11, "prompt": "A neon sign that says \"Ultra\" above a diner at night", "target": "Ultra"}
+{"epoch": 11, "prompt": "A white t-shirt with \"TIDE\" printed across the chest", "target": "TIDE"}
+{"epoch": 11, "prompt": "A newspaper front page with the headline \"499 radar\"", "target": "499 radar"}
+{"epoch": 11, "prompt": "A food truck with \"Kitten Free Maple\" painted on its side", "target": "Kitten Free Maple"}
+{"epoch": 11, "prompt": "A wooden signpost in a forest with the words \"JUNGLE KIOSK GLACIER\" carved into it", "target": "JUNGLE KIOSK GLACIER"}
+{"epoch": 11, "prompt": "A newspaper front page with the headline \"vapor quay anchor lodge opal\"", "target": "vapor quay anchor lodge opal"}
+{"epoch": 11, "prompt": "A baseball cap embroidered with \"Canyon Hotel Fire Ultra Entry\"", "target": "Canyon Hotel Fire Ultra Entry"}
+{"epoch": 12, "prompt": "Graffiti on a brick wall spelling \"eagle\"", "target": "eagle"}
+{"epoch": 12, "prompt": "A baseball cap embroidered with \"Oasis\"", "target": "Oasis"}
+{"epoch": 12, "prompt": "A subway station wall with a tiled sign reading \"STAR\"", "target": "STAR"}
+{"epoch": 12, "prompt": "A newspaper front page with the headline \"rose road\"", "target": "rose road"}
+{"epoch": 12, "prompt": "A glass bottle with a paper label that says \"334 Oasis\"", "target": "334 Oasis"}
+{"epoch": 12, "prompt": "A street billboard that reads \"SPARK SLATE\" against a blue sky", "target": "SPARK SLATE"}
+{"epoch": 12, "prompt": "A handwritten sticky note on a fridge that says \"heart hope heron urchin team\"", "target": "heart hope heron urchin team"}
+{"epoch": 12, "prompt": "A newspaper front page with the headline \"Violet Jewel Bird Quay Wagon\"", "target": "Violet Jewel Bird Quay Wagon"}
+{"epoch": 13, "prompt": "A road sign beside a highway that says \"tiger\"", "target": "tiger"}
+{"epoch": 13, "prompt": "A hardcover book lying on a table with the title \"Gleam\" on its cover", "target": "Gleam"}
+{"epoch": 13, "prompt": "A white t-shirt with \"GINGER\" printed across the chest", "target": "GINGER"}
+{"epoch": 13, "prompt": "A hardcover book lying on a table with the title \"dragon thunder\" on its cover", "target": "dragon thunder"}
+{"epoch": 13, "prompt": "A chalkboard in a classroom with \"Blue Yogurt\" written in white chalk", "target": "Blue Yogurt"}
+{"epoch": 13, "prompt": "A road sign beside a highway that says \"HAVEN TEAM TIME\"", "target": "HAVEN TEAM TIME"}
+{"epoch": 13, "prompt": "A chalkboard in a classroom with \"urban knack garden bird elm\" written in white chalk", "target": "urban knack garden bird elm"}
+{"epoch": 13, "prompt": "A protest banner held by a crowd that reads \"304 Garden Sonic Jelly\"", "target": "304 Garden Sonic Jelly"}
+{"epoch": 14, "prompt": "A wooden signpost in a forest with the words \"sunny\" carved into it", "target": "sunny"}
+{"epoch": 14, "prompt": "A hardcover book lying on a table with the title \"World\" on its cover", "target": "World"}
+{"epoch": 14, "prompt": "A cardboard box with \"STORM\" stamped on the side", "target": "STORM"}
+{"epoch": 14, "prompt": "A wooden door with a brass plate engraved with \"whistle epoch ferry\"", "target": "whistle epoch ferry"}
+{"epoch": 14, "prompt": "A laptop with a sticker that reads \"Magic Breeze\" on its lid", "target": "Magic Breeze"}
+{"epoch": 14, "prompt": "A wooden signpost in a forest with the words \"WHEAT SUNNY REEF\" carved into it", "target": "WHEAT SUNNY REEF"}
+{"epoch": 14, "prompt": "A neon sign that says \"849 delta venue noble\" above a diner at night", "target": "849 delta venue noble"}
+{"epoch": 14, "prompt": "A cardboard box with \"Song Nurse Canyon Zesty\" stamped on the side", "target": "Song Nurse Canyon Zesty"}
+{"epoch": 15, "prompt": "A birthday cake with \"snow\" written in icing", "target": "snow"}
+{"epoch": 15, "prompt": "A newspaper front page with the headline \"Kiwi\"", "target": "Kiwi"}
+{"epoch": 15, "prompt": "A white t-shirt with \"QUIVER\" printed across the chest", "target": "QUIVER"}
+{"epoch": 15, "prompt": "A road sign beside a highway that says \"drift epoch anchor\"", "target": "drift epoch anchor"}
+{"epoch": 15, "prompt": "A protest banner held by a crowd that reads \"Rain Wheat Coffee\"", "target": "Rain Wheat Coffee"}
+{"epoch": 15, "prompt": "A wooden door with a brass plate engraved with \"STAR DESERT\"", "target": "STAR DESERT"}
+{"epoch": 15, "prompt": "A coffee mug on a desk with \"forest magnet orange valley\" printed on its side", "target": "forest magnet orange valley"}
+{"epoch": 15, "prompt": "A road sign beside a highway that says \"Zesty Song Jasper Ridge Grape Gold\"", "target": "Zesty Song Jasper Ridge Grape Gold"}
+{"epoch": 16, "prompt": "A food truck with \"globe\" painted on its side", "target": "globe"}
+{"epoch": 16, "prompt": "A street billboard that reads \"Juice\" against a blue sky", "target": "Juice"}
+{"epoch": 16, "prompt": "Graffiti on a brick wall spelling \"QUOTA\"", "target": "QUOTA"}
+{"epoch": 16, "prompt": "A neon sign that says \"434 kiosk acorn\" above a diner at night", "target": "434 kiosk acorn"}
+{"epoch": 16, "prompt": "A white t-shirt with \"River Jelly Wagon\" printed across the chest", "target": "River Jelly Wagon"}
+{"epoch": 16, "prompt": "A baseball cap embroidered with \"EXIT 756\"", "target": "EXIT 756"}
+{"epoch": 16, "prompt": "A movie poster with the title \"gold 994 usher globe\" in bold letters", "target": "gold 994 usher globe"}
+{"epoch": 16, "prompt": "A glass bottle with a paper label that says \"Union Yogurt Gleam Token Engine\"", "target": "Union Yogurt Gleam Token Engine"}
+{"epoch": 17, "prompt": "A whiteboard in an office with \"farm\" written in blue marker", "target": "farm"}
+{"epoch": 17, "prompt": "A food truck with \"Kelp\" painted on its side", "target": "Kelp"}
+{"epoch": 17, "prompt": "A neon sign that says \"IMAGE\" above a diner at night", "target": "IMAGE"}
+{"epoch": 17, "prompt": "A protest banner held by a crowd that reads \"south red\"", "target": "south red"}
+{"epoch": 17, "prompt": "A wooden door with a brass plate engraved with \"Earth Cinema Pixel\"", "target": "Earth Cinema Pixel"}
+{"epoch": 17, "prompt": "A laptop with a sticker that reads \"RIVER LODGE\" on its lid", "target": "RIVER LODGE"}
+{"epoch": 17, "prompt": "A protest banner held by a crowd that reads \"koala globe entry royal tiger\"", "target": "koala globe entry royal tiger"}
+{"epoch": 17, "prompt": "A hardcover book lying on a table with the title \"Breeze Lodge Delta Rocket Tiger Juice\" on its cover", "target": "Breeze Lodge Delta Rocket Tiger Juice"}
+{"epoch": 18, "prompt": "A neon sign that says \"vine\" above a diner at night", "target": "vine"}
+{"epoch": 18, "prompt": "A laptop with a sticker that reads \"Beacon\" on its lid", "target": "Beacon"}
+{"epoch": 18, "prompt": "A wooden signpost in a forest with the words \"OASIS\" carved into it", "target": "OASIS"}
+{"epoch": 18, "prompt": "A whiteboard in an office with \"club haven basket\" written in blue marker", "target": "club haven basket"}
+{"epoch": 18, "prompt": "A protest banner held by a crowd that reads \"Entry 510 Yellow\"", "target": "Entry 510 Yellow"}
+{"epoch": 18, "prompt": "A hardcover book lying on a table with the title \"MOON DRAGON FERRY\" on its cover", "target": "MOON DRAGON FERRY"}
+{"epoch": 18, "prompt": "A street billboard that reads \"slate sunset vital fresh venue\" against a blue sky", "target": "slate sunset vital fresh venue"}
+{"epoch": 18, "prompt": "A wooden signpost in a forest with the words \"Nest 959 Quiet Mirth Xenon\" carved into it", "target": "Nest 959 Quiet Mirth Xenon"}
+{"epoch": 19, "prompt": "A food truck with \"west\" painted on its side", "target": "west"}
+{"epoch": 19, "prompt": "A baseball cap embroidered with \"Elm\"", "target": "Elm"}
+{"epoch": 19, "prompt": "A food truck with \"WHEAT\" painted on its side", "target": "WHEAT"}
+{"epoch": 19, "prompt": "A newspaper front page with the headline \"green baker noble\"", "target": "green baker noble"}
+{"epoch": 19, "prompt": "A vintage postcard with \"Vapor Breeze Fish\" printed along the top", "target": "Vapor Breeze Fish"}
+{"epoch": 19, "prompt": "A handwritten sticky note on a fridge that says \"WALNUT USHER\"", "target": "WALNUT USHER"}
+{"epoch": 19, "prompt": "A whiteboard in an office with \"igloo ember urchin rabbit\" written in blue marker", "target": "igloo ember urchin rabbit"}
+{"epoch": 19, "prompt": "A hardcover book lying on a table with the title \"Button 460 Ivory Hill\" on its cover", "target": "Button 460 Ivory Hill"}
+{"epoch": 20, "prompt": "A wooden door with a brass plate engraved with \"maple\"", "target": "maple"}
+{"epoch": 20, "prompt": "A subway station wall with a tiled sign reading \"Engine\"", "target": "Engine"}
+{"epoch": 20, "prompt": "A baseball cap embroidered with \"NOODLE\"", "target": "NOODLE"}
+{"epoch": 20, "prompt": "A storefront window with \"plaza field\" painted on the glass", "target": "plaza field"}
+{"epoch": 20, "prompt": "A birthday cake with \"Bison Heart\" written in icing", "target": "Bison Heart"}
+{"epoch": 20, "prompt": "A wooden door with a brass plate engraved with \"WEST YOGURT NOODLE\"", "target": "WEST YOGURT NOODLE"}
+{"epoch": 20, "prompt": "A whiteboard in an office with \"cherry 419 water willow\" written in blue marker", "target": "cherry 419 water willow"}
+{"epoch": 20, "prompt": "A hardcover book lying on a table with the title \"531 Kelp Rose Sunset Shop Hazel\" on its cover", "target": "531 Kelp Rose Sunset Shop Hazel"}
+{"epoch": 21, "prompt": "A cardboard box with \"wave\" stamped on the side", "target": "wave"}
+{"epoch": 21, "prompt": "A baseball cap embroidered with \"Slate\"", "target": "Slate"}
+{"epoch": 21, "prompt": "A movie poster with the title \"RADAR\" in bold letters", "target": "RADAR"}
+{"epoch": 21, "prompt": "A coffee mug on a desk with \"magnet orbit\" printed on its side", "target": "magnet orbit"}
+{"epoch": 21, "prompt": "A baseball cap embroidered with \"Total Happy Tide\"", "target": "Total Happy Tide"}
+{"epoch": 21, "prompt": "A cardboard box with \"HAPPY 349 LUNAR\" stamped on the side", "target": "HAPPY 349 LUNAR"}
+{"epoch": 21, "prompt": "A subway station wall with a tiled sign reading \"silver daisy lemon grape heart union\"", "target": "silver daisy lemon grape heart union"}
+{"epoch": 21, "prompt": "A street billboard that reads \"Urchin Venue Candle Storm Harbor\" against a blue sky", "target": "Urchin Venue Candle Storm Harbor"}
+{"epoch": 22, "prompt": "A newspaper front page with the headline \"baker\"", "target": "baker"}
+{"epoch": 22, "prompt": "A vintage postcard with \"Rose\" printed along the top", "target": "Rose"}
+{"epoch": 22, "prompt": "A street billboard that reads \"PRISM\" against a blue sky", "target": "PRISM"}
+{"epoch": 22, "prompt": "A handwritten sticky note on a fridge that says \"kitten olive pixel\"", "target": "kitten olive pixel"}
+{"epoch": 22, "prompt": "A street billboard that reads \"Hazel Slate\" against a blue sky", "target": "Hazel Slate"}
+{"epoch": 22, "prompt": "A chalkboard in a classroom with \"PENCIL SONG JELLY\" written in white chalk", "target": "PENCIL SONG JELLY"}
+{"epoch": 22, "prompt": "A wooden door with a brass plate engraved with \"news cafe image world delta\"", "target": "news cafe image world delta"}
+{"epoch": 22, "prompt": "A handwritten sticky note on a fridge that says \"Raven Silver Night Market Umber Zebra\"", "target": "Raven Silver Night Market Umber Zebra"}
+{"epoch": 23, "prompt": "A hardcover book lying on a table with the title \"bloom\" on its cover", "target": "bloom"}
+{"epoch": 23, "prompt": "A wooden signpost in a forest with the words \"Anchor\" carved into it", "target": "Anchor"}
+{"epoch": 23, "prompt": "A neon sign that says \"RIDGE\" above a diner at night", "target": "RIDGE"}
+{"epoch": 23, "prompt": "A baseball cap embroidered with \"noble park earth\"", "target": "noble park earth"}
+{"epoch": 23, "prompt": "A vintage postcard with \"North Yogurt\" printed along the top", "target": "North Yogurt"}
+{"epoch": 23, "prompt": "Graffiti on a brick wall spelling \"LIGHT 378\"", "target": "LIGHT 378"}
+{"epoch": 23, "prompt": "A street billboard that reads \"song fossil basket quartz cinema\" against a blue sky", "target": "song fossil basket quartz cinema"}
+{"epoch": 23, "prompt": "A protest banner held by a crowd that reads \"Cobalt Ferry Ultra Depot\"", "target": "Cobalt Ferry Ultra Depot"}
+{"epoch": 24, "prompt": "A wooden door with a brass plate engraved with \"falcon\"", "target": "falcon"}
+{"epoch": 24, "prompt": "A vintage postcard with \"Cherry\" printed along the top", "target": "Cherry"}
+{"epoch": 24, "prompt": "Graffiti on a brick wall spelling \"TOTAL\"", "target": "TOTAL"}
+{"epoch": 24, "prompt": "A chalkboard in a classroom with \"apple orbit\" written in white chalk", "target": "apple orbit"}
+{"epoch": 24, "prompt": "A handwritten sticky note on a fridge that says \"Jungle Wheat\"", "target": "Jungle Wheat"}
+{"epoch": 24, "prompt": "A street billboard that reads \"ATLAS 223\" against a blue sky", "target": "ATLAS 223"}
+{"epoch": 24, "prompt": "A road sign beside a highway that says \"lantern oyster forest snow\"", "target": "lantern oyster forest snow"}
+{"epoch": 24, "prompt": "A hardcover book lying on a table with the title \"Falcon Eagle South Zenith Quick Home\" on its cover", "target": "Falcon Eagle South Zenith Quick Home"}
+{"epoch": 25, "prompt": "A food truck with \"west\" painted on its side", "target": "west"}
+{"epoch": 25, "prompt": "A wooden door with a brass plate engraved with \"Sale\"", "target": "Sale"}
+{"epoch": 25, "prompt": "A glass bottle with a paper label that says \"OPEN\"", "target": "OPEN"}
+{"epoch": 25, "prompt": "A whiteboard in an office with \"hotel olive\" written in blue marker", "target": "hotel olive"}
+{"epoch": 25, "prompt": "A neon sign that says \"Urban Lilac\" above a diner at night", "target": "Urban Lilac"}
+{"epoch": 25, "prompt": "A movie poster with the title \"RABBIT MIST BAMBOO\" in bold letters", "target": "RABBIT MIST BAMBOO"}
+{"epoch": 25, "prompt": "Graffiti on a brick wall spelling \"xenon storm south ivory\"", "target": "xenon storm south ivory"}
+{"epoch": 25, "prompt": "A protest banner held by a crowd that reads \"Forest Index Sale Pepper Thunder\"", "target": "Forest Index Sale Pepper Thunder"}
+{"epoch": 26, "prompt": "A whiteboard in an office with \"apple\" written in blue marker", "target": "apple"}
+{"epoch": 26, "prompt": "A vintage postcard with \"Farm\" printed along the top", "target": "Farm"}
+{"epoch": 26, "prompt": "A white t-shirt with \"FIELD\" printed across the chest", "target": "FIELD"}
+{"epoch": 26, "prompt": "A baseball cap embroidered with \"button index 417\"", "target": "button index 417"}
+{"epoch": 26, "prompt": "Graffiti on a brick wall spelling \"Candle Saddle\"", "target": "Candle Saddle"}
+{"epoch": 26, "prompt": "A wooden signpost in a forest with the words \"ROAD QUOTA VITAL\" carved into it", "target": "ROAD QUOTA VITAL"}
+{"epoch": 26, "prompt": "A movie poster with the title \"basket night zipper time world\" in bold letters", "target": "basket night zipper time world"}
+{"epoch": 26, "prompt": "A white t-shirt with \"Tower Green Moon Cherry Fire Nest\" printed across the chest", "target": "Tower Green Moon Cherry Fire Nest"}
+{"epoch": 27, "prompt": "A whiteboard in an office with \"whistle\" written in blue marker", "target": "whistle"}
+{"epoch": 27, "prompt": "A vintage postcard with \"Cactus\" printed along the top", "target": "Cactus"}
+{"epoch": 27, "prompt": "A neon sign that says \"TOKEN\" above a diner at night", "target": "TOKEN"}
+{"epoch": 27, "prompt": "A baseball cap embroidered with \"opera whistle\"", "target": "opera whistle"}
+{"epoch": 27, "prompt": "A whiteboard in an office with \"Feather 445 Ribbon\" written in blue marker", "target": "Feather 445 Ribbon"}
+{"epoch": 27, "prompt": "A whiteboard in an office with \"TOTAL REEF VELVET\" written in blue marker", "target": "TOTAL REEF VELVET"}
+{"epoch": 27, "prompt": "A road sign beside a highway that says \"west zenith 541 joker red\"", "target": "west zenith 541 joker red"}
+{"epoch": 27, "prompt": "A movie poster with the title \"Lucky Storm Sale Love Oasis\" in bold letters", "target": "Lucky Storm Sale Love Oasis"}
+{"epoch": 28, "prompt": "A hardcover book lying on a table with the title \"ultra\" on its cover", "target": "ultra"}
+{"epoch": 28, "prompt": "A street billboard that reads \"Silver\" against a blue sky", "target": "Silver"}
+{"epoch": 28, "prompt": "A glass bottle with a paper label that says \"HILL\"", "target": "HILL"}
+{"epoch": 28, "prompt": "A cardboard box with \"vapor blue noodle\" stamped on the side", "target": "vapor blue noodle"}
+{"epoch": 28, "prompt": "A storefront window with \"Velvet Union\" painted on the glass", "target": "Velvet Union"}
+{"epoch": 28, "prompt": "A neon sign that says \"GINGER FARM QUICK\" above a diner at night", "target": "GINGER FARM QUICK"}
+{"epoch": 28, "prompt": "A laptop with a sticker that reads \"wheat thunder zenith wagon team world\" on its lid", "target": "wheat thunder zenith wagon team world"}
+{"epoch": 28, "prompt": "A baseball cap embroidered with \"Lotus Maple Yogurt Jade Quiet\"", "target": "Lotus Maple Yogurt Jade Quiet"}
+{"epoch": 29, "prompt": "A storefront window with \"nest\" painted on the glass", "target": "nest"}
+{"epoch": 29, "prompt": "A newspaper front page with the headline \"Image\"", "target": "Image"}
+{"epoch": 29, "prompt": "Graffiti on a brick wall spelling \"ZONE\"", "target": "ZONE"}
+{"epoch": 29, "prompt": "A newspaper front page with the headline \"usher radar\"", "target": "usher radar"}
+{"epoch": 29, "prompt": "A coffee mug on a desk with \"Reef Heron\" printed on its side", "target": "Reef Heron"}
+{"epoch": 29, "prompt": "A newspaper front page with the headline \"VAPOR PIXEL BREEZE\"", "target": "VAPOR PIXEL BREEZE"}
+{"epoch": 29, "prompt": "Graffiti on a brick wall spelling \"engine river night gleam 770 hammer\"", "target": "engine river night gleam 770 hammer"}
+{"epoch": 29, "prompt": "A movie poster with the title \"Salon Ivory Apple Dune\" in bold letters", "target": "Salon Ivory Apple Dune"}
+{"epoch": 30, "prompt": "A whiteboard in an office with \"parrot\" written in blue marker", "target": "parrot"}
+{"epoch": 30, "prompt": "A storefront window with \"Jasper\" painted on the glass", "target": "Jasper"}
+{"epoch": 30, "prompt": "A movie poster with the title \"JASPER\" in bold letters", "target": "JASPER"}
+{"epoch": 30, "prompt": "A vintage postcard with \"969 queen\" printed along the top", "target": "969 queen"}
+{"epoch": 30, "prompt": "A subway station wall with a tiled sign reading \"Flame Ridge\"", "target": "Flame Ridge"}
+{"epoch": 30, "prompt": "A coffee mug on a desk with \"708 HILL\" printed on its side", "target": "708 HILL"}
+{"epoch": 30, "prompt": "A hardcover book lying on a table with the title \"yacht 274 yogurt cherry hill quiet\" on its cover", "target": "yacht 274 yogurt cherry hill quiet"}
+{"epoch": 30, "prompt": "A street billboard that reads \"Song Bloom Raven Dragon Candle\" against a blue sky", "target": "Song Bloom Raven Dragon Candle"}
+{"epoch": 31, "prompt": "A movie poster with the title \"water\" in bold letters", "target": "water"}
+{"epoch": 31, "prompt": "A baseball cap embroidered with \"Hazel\"", "target": "Hazel"}
+{"epoch": 31, "prompt": "A street billboard that reads \"KARMA\" against a blue sky", "target": "KARMA"}
+{"epoch": 31, "prompt": "A glass bottle with a paper label that says \"harbor hill 494\"", "target": "harbor hill 494"}
+{"epoch": 31, "prompt": "A protest banner held by a crowd that reads \"Quay Joker\"", "target": "Quay Joker"}
+{"epoch": 31, "prompt": "A protest banner held by a crowd that reads \"UNITY VITAL\"", "target": "UNITY VITAL"}
+{"epoch": 31, "prompt": "A chalkboard in a classroom with \"free rocket zipper velvet\" written in white chalk", "target": "free rocket zipper velvet"}
+{"epoch": 31, "prompt": "A baseball cap embroidered with \"Ember North Gleam Button\"", "target": "Ember North Gleam Button"}
+{"epoch": 32, "prompt": "A cardboard box with \"fire\" stamped on the side", "target": "fire"}
+{"epoch": 32, "prompt": "A glass bottle with a paper label that says \"Hammer\"", "target": "Hammer"}
+{"epoch": 32, "prompt": "Graffiti on a brick wall spelling \"PARTY\"", "target": "PARTY"}
+{"epoch": 32, "prompt": "A glass bottle with a paper label that says \"quay radar\"", "target": "quay radar"}
+{"epoch": 32, "prompt": "A storefront window with \"Orange Zenith Yonder\" painted on the glass", "target": "Orange Zenith Yonder"}
+{"epoch": 32, "prompt": "Graffiti on a brick wall spelling \"DRAGON CANDLE\"", "target": "DRAGON CANDLE"}
+{"epoch": 32, "prompt": "A hardcover book lying on a table with the title \"salon vine pearl harbor sunny 756\" on its cover", "target": "salon vine pearl harbor sunny 756"}
+{"epoch": 32, "prompt": "A storefront window with \"Quiver Image North Lodge Fish Oyster\" painted on the glass", "target": "Quiver Image North Lodge Fish Oyster"}
+{"epoch": 33, "prompt": "A cardboard box with \"falcon\" stamped on the side", "target": "falcon"}
+{"epoch": 33, "prompt": "A newspaper front page with the headline \"Venue\"", "target": "Venue"}
+{"epoch": 33, "prompt": "A road sign beside a highway that says \"USHER\"", "target": "USHER"}
+{"epoch": 33, "prompt": "A chalkboard in a classroom with \"depot green magnet\" written in white chalk", "target": "depot green magnet"}
+{"epoch": 33, "prompt": "A wooden door with a brass plate engraved with \"763 Ranch Plaza\"", "target": "763 Ranch Plaza"}
+{"epoch": 33, "prompt": "A vintage postcard with \"FIRE ROYAL BASKET\" printed along the top", "target": "FIRE ROYAL BASKET"}
+{"epoch": 33, "prompt": "A food truck with \"market venue news flint\" painted on its side", "target": "market venue news flint"}
+{"epoch": 33, "prompt": "A laptop with a sticker that reads \"Radar Gleam Cobalt News Noodle Lantern\" on its lid", "target": "Radar Gleam Cobalt News Noodle Lantern"}
+{"epoch": 34, "prompt": "A birthday cake with \"cobalt\" written in icing", "target": "cobalt"}
+{"epoch": 34, "prompt": "A cardboard box with \"Koala\" stamped on the side", "target": "Koala"}
+{"epoch": 34, "prompt": "A storefront window with \"METRO\" painted on the glass", "target": "METRO"}
+{"epoch": 34, "prompt": "A birthday cake with \"urban haven\" written in icing", "target": "urban haven"}
+{"epoch": 34, "prompt": "A wooden door with a brass plate engraved with \"Fish Olive\"", "target": "Fish Olive"}
+{"epoch": 34, "prompt": "A baseball cap embroidered with \"QUILT CACTUS 955\"", "target": "QUILT CACTUS 955"}
+{"epoch": 34, "prompt": "A birthday cake with \"opal ivory snow joker rose 989\" written in icing", "target": "opal ivory snow joker rose 989"}
+{"epoch": 34, "prompt": "A street billboard that reads \"Noodle Metro Breeze Oasis Rabbit Cafe\" against a blue sky", "target": "Noodle Metro Breeze Oasis Rabbit Cafe"}
+{"epoch": 35, "prompt": "A street billboard that reads \"guitar\" against a blue sky", "target": "guitar"}
+{"epoch": 35, "prompt": "A storefront window with \"Basket\" painted on the glass", "target": "Basket"}
+{"epoch": 35, "prompt": "A white t-shirt with \"GUITAR\" printed across the chest", "target": "GUITAR"}
+{"epoch": 35, "prompt": "A newspaper front page with the headline \"river 123\"", "target": "river 123"}
+{"epoch": 35, "prompt": "A hardcover book lying on a table with the title \"Game Nurse Quiet\" on its cover", "target": "Game Nurse Quiet"}
+{"epoch": 35, "prompt": "A white t-shirt with \"BISON MAPLE COBALT\" printed across the chest", "target": "BISON MAPLE COBALT"}
+{"epoch": 35, "prompt": "A newspaper front page with the headline \"apple park market violet\"", "target": "apple park market violet"}
+{"epoch": 35, "prompt": "A chalkboard in a classroom with \"Image Quilt Bloom Bamboo Tide Free\" written in white chalk", "target": "Image Quilt Bloom Bamboo Tide Free"}
+{"epoch": 36, "prompt": "A food truck with \"yacht\" painted on its side", "target": "yacht"}
+{"epoch": 36, "prompt": "A whiteboard in an office with \"Oasis\" written in blue marker", "target": "Oasis"}
+{"epoch": 36, "prompt": "A movie poster with the title \"EAST\" in bold letters", "target": "EAST"}
+{"epoch": 36, "prompt": "A cardboard box with \"basket echo\" stamped on the side", "target": "basket echo"}
+{"epoch": 36, "prompt": "A birthday cake with \"Bakery Quay\" written in icing", "target": "Bakery Quay"}
+{"epoch": 36, "prompt": "A food truck with \"TIGER SHOP\" painted on its side", "target": "TIGER SHOP"}
+{"epoch": 36, "prompt": "A wooden door with a brass plate engraved with \"candle lemon water orange\"", "target": "candle lemon water orange"}
+{"epoch": 36, "prompt": "Graffiti on a brick wall spelling \"Park Tulip News Cafe\"", "target": "Park Tulip News Cafe"}
+{"epoch": 37, "prompt": "A movie poster with the title \"tulip\" in bold letters", "target": "tulip"}
+{"epoch": 37, "prompt": "A handwritten sticky note on a fridge that says \"Wind\"", "target": "Wind"}
+{"epoch": 37, "prompt": "A protest banner held by a crowd that reads \"NEST\"", "target": "NEST"}
+{"epoch": 37, "prompt": "A protest banner held by a crowd that reads \"news 844 pepper\"", "target": "news 844 pepper"}
+{"epoch": 37, "prompt": "A protest banner held by a crowd that reads \"Royal Urban Metro\"", "target": "Royal Urban Metro"}
+{"epoch": 37, "prompt": "A whiteboard in an office with \"NECTAR 817 ARROW\" written in blue marker", "target": "NECTAR 817 ARROW"}
+{"epoch": 37, "prompt": "A street billboard that reads \"hope film basket ivory time\" against a blue sky", "target": "hope film basket ivory time"}
+{"epoch": 37, "prompt": "A handwritten sticky note on a fridge that says \"Team Tree Noble Vivid\"", "target": "Team Tree Noble Vivid"}
+{"epoch": 38, "prompt": "A baseball cap embroidered with \"image\"", "target": "image"}
+{"epoch": 38, "prompt": "A hardcover book lying on a table with the title \"Urban\" on its cover", "target": "Urban"}
+{"epoch": 38, "prompt": "Graffiti on a brick wall spelling \"TULIP\"", "target": "TULIP"}
+{"epoch": 38, "prompt": "A food truck with \"west 137 haven\" painted on its side", "target": "west 137 haven"}
+{"epoch": 38, "prompt": "A chalkboard in a classroom with \"Sunset 457\" written in white chalk", "target": "Sunset 457"}
+{"epoch": 38, "prompt": "A birthday cake with \"JOKER 586\" written in icing", "target": "JOKER 586"}
+{"epoch": 38, "prompt": "A protest banner held by a crowd that reads \"orbit daisy saddle sunny heart vapor\"", "target": "orbit daisy saddle sunny heart vapor"}
+{"epoch": 38, "prompt": "A whiteboard in an office with \"Coffee Shop Jelly Maple Drift\" written in blue marker", "target": "Coffee Shop Jelly Maple Drift"}
+{"epoch": 39, "prompt": "A movie poster with the title \"cherry\" in bold letters", "target": "cherry"}
+{"epoch": 39, "prompt": "A protest banner held by a crowd that reads \"Rain\"", "target": "Rain"}
+{"epoch": 39, "prompt": "A food truck with \"PARTY\" painted on its side", "target": "PARTY"}
+{"epoch": 39, "prompt": "A wooden signpost in a forest with the words \"park zenith\" carved into it", "target": "park zenith"}
+{"epoch": 39, "prompt": "A white t-shirt with \"Union Apple Quartz\" printed across the chest", "target": "Union Apple Quartz"}
+{"epoch": 39, "prompt": "A protest banner held by a crowd that reads \"HAZEL FLINT\"", "target": "HAZEL FLINT"}
+{"epoch": 39, "prompt": "A baseball cap embroidered with \"walnut feather snow opal tower cabin\"", "target": "walnut feather snow opal tower cabin"}
+{"epoch": 39, "prompt": "A vintage postcard with \"Ember Silver Love Flame Vine Grove\" printed along the top", "target": "Ember Silver Love Flame Vine Grove"}
+{"epoch": 40, "prompt": "A neon sign that says \"ivory\" above a diner at night", "target": "ivory"}
+{"epoch": 40, "prompt": "A storefront window with \"Atlas\" painted on the glass", "target": "Atlas"}
+{"epoch": 40, "prompt": "A wooden signpost in a forest with the words \"NOODLE\" carved into it", "target": "NOODLE"}
+{"epoch": 40, "prompt": "A chalkboard in a classroom with \"total planet\" written in white chalk", "target": "total planet"}
+{"epoch": 40, "prompt": "A wooden signpost in a forest with the words \"Castle Total\" carved into it", "target": "Castle Total"}
+{"epoch": 40, "prompt": "A baseball cap embroidered with \"LEMON HAZEL EMBER\"", "target": "LEMON HAZEL EMBER"}
+{"epoch": 40, "prompt": "A storefront window with \"zipper exit nurse cafe\" painted on the glass", "target": "zipper exit nurse cafe"}
+{"epoch": 40, "prompt": "A newspaper front page with the headline \"Rose Opera Team Napkin\"", "target": "Rose Opera Team Napkin"}
+{"epoch": 41, "prompt": "A whiteboard in an office with \"song\" written in blue marker", "target": "song"}
+{"epoch": 41, "prompt": "A vintage postcard with \"Lucky\" printed along the top", "target": "Lucky"}
+{"epoch": 41, "prompt": "A cardboard box with \"FISH\" stamped on the side", "target": "FISH"}
+{"epoch": 41, "prompt": "A chalkboard in a classroom with \"moon tunnel\" written in white chalk", "target": "moon tunnel"}
+{"epoch": 41, "prompt": "A handwritten sticky note on a fridge that says \"993 Walnut Silver\"", "target": "993 Walnut Silver"}
+{"epoch": 41, "prompt": "A chalkboard in a classroom with \"WORLD LIGHT\" written in white chalk", "target": "WORLD LIGHT"}
+{"epoch": 41, "prompt": "Graffiti on a brick wall spelling \"bistro love frost gleam 175\"", "target": "bistro love frost gleam 175"}
+{"epoch": 41, "prompt": "A neon sign that says \"935 Apple Desert Yonder North Ultra\" above a diner at night", "target": "935 Apple Desert Yonder North Ultra"}
+{"epoch": 42, "prompt": "A glass bottle with a paper label that says \"magnet\"", "target": "magnet"}
+{"epoch": 42, "prompt": "A wooden signpost in a forest with the words \"Joker\" carved into it", "target": "Joker"}
+{"epoch": 42, "prompt": "A laptop with a sticker that reads \"SADDLE\" on its lid", "target": "SADDLE"}
+{"epoch": 42, "prompt": "A glass bottle with a paper label that says \"quiet 196 yield\"", "target": "quiet 196 yield"}
+{"epoch": 42, "prompt": "A white t-shirt with \"Vine Metro Quiet\" printed across the chest", "target": "Vine Metro Quiet"}
+{"epoch": 42, "prompt": "A glass bottle with a paper label that says \"ARROW INLET\"", "target": "ARROW INLET"}
+{"epoch": 42, "prompt": "A baseball cap embroidered with \"bistro zonal queen exit\"", "target": "bistro zonal queen exit"}
+{"epoch": 42, "prompt": "A hardcover book lying on a table with the title \"Xenon Nest Zonal Yonder Ranch Candle\" on its cover", "target": "Xenon Nest Zonal Yonder Ranch Candle"}
+{"epoch": 43, "prompt": "A wooden door with a brass plate engraved with \"zebra\"", "target": "zebra"}
+{"epoch": 43, "prompt": "A whiteboard in an office with \"East\" written in blue marker", "target": "East"}
+{"epoch": 43, "prompt": "A chalkboard in a classroom with \"FIELD\" written in white chalk", "target": "FIELD"}
+{"epoch": 43, "prompt": "A road sign beside a highway that says \"cafe 2 whistle\"", "target": "cafe 2 whistle"}
+{"epoch": 43, "prompt": "A whiteboard in an office with \"404 River Tiger\" written in blue marker", "target": "404 River Tiger"}
+{"epoch": 43, "prompt": "A subway station wall with a tiled sign reading \"NAPKIN WAVE YELLOW\"", "target": "NAPKIN WAVE YELLOW"}
+{"epoch": 43, "prompt": "A whiteboard in an office with \"glacier raven beacon moon\" written in blue marker", "target": "glacier raven beacon moon"}
+{"epoch": 43, "prompt": "A laptop with a sticker that reads \"Falcon Mirth Apple Ribbon\" on its lid", "target": "Falcon Mirth Apple Ribbon"}
+{"epoch": 44, "prompt": "A protest banner held by a crowd that reads \"quota\"", "target": "quota"}
+{"epoch": 44, "prompt": "A white t-shirt with \"Omega\" printed across the chest", "target": "Omega"}
+{"epoch": 44, "prompt": "A wooden signpost in a forest with the words \"CHERRY\" carved into it", "target": "CHERRY"}
+{"epoch": 44, "prompt": "A whiteboard in an office with \"desert lantern lunar\" written in blue marker", "target": "desert lantern lunar"}
+{"epoch": 44, "prompt": "A coffee mug on a desk with \"Queen Sale\" printed on its side", "target": "Queen Sale"}
+{"epoch": 44, "prompt": "A vintage postcard with \"VITAL DELTA 804\" printed along the top", "target": "VITAL DELTA 804"}
+{"epoch": 44, "prompt": "A handwritten sticky note on a fridge that says \"field juice ranch salon haven ocean\"", "target": "field juice ranch salon haven ocean"}
+{"epoch": 44, "prompt": "A newspaper front page with the headline \"Guitar Baker Hazel Farm Radar\"", "target": "Guitar Baker Hazel Farm Radar"}
+{"epoch": 45, "prompt": "A chalkboard in a classroom with \"south\" written in white chalk", "target": "south"}
+{"epoch": 45, "prompt": "A neon sign that says \"Pine\" above a diner at night", "target": "Pine"}
+{"epoch": 45, "prompt": "A glass bottle with a paper label that says \"MOTEL\"", "target": "MOTEL"}
+{"epoch": 45, "prompt": "A birthday cake with \"royal beacon\" written in icing", "target": "royal beacon"}
+{"epoch": 45, "prompt": "A protest banner held by a crowd that reads \"Ranch Mango\"", "target": "Ranch Mango"}
+{"epoch": 45, "prompt": "A whiteboard in an office with \"QUIET MOTEL\" written in blue marker", "target": "QUIET MOTEL"}
+{"epoch": 45, "prompt": "A street billboard that reads \"igloo guitar mist cloud\" against a blue sky", "target": "igloo guitar mist cloud"}
+{"epoch": 45, "prompt": "A neon sign that says \"Valley Usher Opera Window Gold\" above a diner at night", "target": "Valley Usher Opera Window Gold"}
+{"epoch": 46, "prompt": "A chalkboard in a classroom with \"west\" written in white chalk", "target": "west"}
+{"epoch": 46, "prompt": "A coffee mug on a desk with \"Opera\" printed on its side", "target": "Opera"}
+{"epoch": 46, "prompt": "A cardboard box with \"EARTH\" stamped on the side", "target": "EARTH"}
+{"epoch": 46, "prompt": "A movie poster with the title \"quiet guitar\" in bold letters", "target": "quiet guitar"}
+{"epoch": 46, "prompt": "A storefront window with \"Globe Union\" painted on the glass", "target": "Globe Union"}
+{"epoch": 46, "prompt": "A white t-shirt with \"QUILT WINDOW TEAM\" printed across the chest", "target": "QUILT WINDOW TEAM"}
+{"epoch": 46, "prompt": "A birthday cake with \"farm tulip karma tide island\" written in icing", "target": "farm tulip karma tide island"}
+{"epoch": 46, "prompt": "A protest banner held by a crowd that reads \"Earth Opal Image Urchin\"", "target": "Earth Opal Image Urchin"}
+{"epoch": 47, "prompt": "A laptop with a sticker that reads \"raven\" on its lid", "target": "raven"}
+{"epoch": 47, "prompt": "A laptop with a sticker that reads \"Song\" on its lid", "target": "Song"}
+{"epoch": 47, "prompt": "A movie poster with the title \"ARROW\" in bold letters", "target": "ARROW"}
+{"epoch": 47, "prompt": "A birthday cake with \"velvet entry\" written in icing", "target": "velvet entry"}
+{"epoch": 47, "prompt": "A whiteboard in an office with \"738 Saddle Pepper\" written in blue marker", "target": "738 Saddle Pepper"}
+{"epoch": 47, "prompt": "A chalkboard in a classroom with \"ROSE STAR HAVEN\" written in white chalk", "target": "ROSE STAR HAVEN"}
+{"epoch": 47, "prompt": "A chalkboard in a classroom with \"bloom mist lemon radar\" written in white chalk", "target": "bloom mist lemon radar"}
+{"epoch": 47, "prompt": "A wooden door with a brass plate engraved with \"Zone Union 311 Ranch Daisy\"", "target": "Zone Union 311 Ranch Daisy"}
+{"epoch": 48, "prompt": "A white t-shirt with \"ember\" printed across the chest", "target": "ember"}
+{"epoch": 48, "prompt": "A laptop with a sticker that reads \"Bamboo\" on its lid", "target": "Bamboo"}
+{"epoch": 48, "prompt": "A vintage postcard with \"HARBOR\" printed along the top", "target": "HARBOR"}
+{"epoch": 48, "prompt": "A wooden door with a brass plate engraved with \"reef snow\"", "target": "reef snow"}
+{"epoch": 48, "prompt": "A hardcover book lying on a table with the title \"Hotel River\" on its cover", "target": "Hotel River"}
+{"epoch": 48, "prompt": "A movie poster with the title \"RABBIT BRIDGE\" in bold letters", "target": "RABBIT BRIDGE"}
+{"epoch": 48, "prompt": "A movie poster with the title \"dune elm yonder opal vine 257\" in bold letters", "target": "dune elm yonder opal vine 257"}
+{"epoch": 48, "prompt": "A road sign beside a highway that says \"Harbor Wheat Rain Velvet Rabbit Lilac\"", "target": "Harbor Wheat Rain Velvet Rabbit Lilac"}
+{"epoch": 49, "prompt": "Graffiti on a brick wall spelling \"orange\"", "target": "orange"}
+{"epoch": 49, "prompt": "A coffee mug on a desk with \"Cafe\" printed on its side", "target": "Cafe"}
+{"epoch": 49, "prompt": "A storefront window with \"KELP\" painted on the glass", "target": "KELP"}
+{"epoch": 49, "prompt": "A baseball cap embroidered with \"saddle radar\"", "target": "saddle radar"}
+{"epoch": 49, "prompt": "A whiteboard in an office with \"Market Mist\" written in blue marker", "target": "Market Mist"}
+{"epoch": 49, "prompt": "A chalkboard in a classroom with \"VALLEY OLIVE\" written in white chalk", "target": "VALLEY OLIVE"}
+{"epoch": 49, "prompt": "A coffee mug on a desk with \"lodge zenith diner rabbit daisy flint\" printed on its side", "target": "lodge zenith diner rabbit daisy flint"}
+{"epoch": 49, "prompt": "A cardboard box with \"Zipper 565 Water West\" stamped on the side", "target": "Zipper 565 Water West"}
+{"epoch": 50, "prompt": "A glass bottle with a paper label that says \"jewel\"", "target": "jewel"}
+{"epoch": 50, "prompt": "A birthday cake with \"East\" written in icing", "target": "East"}
+{"epoch": 50, "prompt": "A storefront window with \"JACKET\" painted on the glass", "target": "JACKET"}
+{"epoch": 50, "prompt": "A handwritten sticky note on a fridge that says \"umbrella zenith valley\"", "target": "umbrella zenith valley"}
+{"epoch": 50, "prompt": "A food truck with \"Storm Green Hill\" painted on its side", "target": "Storm Green Hill"}
+{"epoch": 50, "prompt": "A wooden door with a brass plate engraved with \"162 ZONE OLIVE\"", "target": "162 ZONE OLIVE"}
+{"epoch": 50, "prompt": "A laptop with a sticker that reads \"vine image lantern sunset\" on its lid", "target": "vine image lantern sunset"}
+{"epoch": 50, "prompt": "A hardcover book lying on a table with the title \"Orbit Globe Pepper Tide Violet Vine\" on its cover", "target": "Orbit Globe Pepper Tide Violet Vine"}
+{"epoch": 51, "prompt": "A hardcover book lying on a table with the title \"spark\" on its cover", "target": "spark"}
+{"epoch": 51, "prompt": "A road sign beside a highway that says \"Orange\"", "target": "Orange"}
+{"epoch": 51, "prompt": "A whiteboard in an office with \"PLANET\" written in blue marker", "target": "PLANET"}
+{"epoch": 51, "prompt": "A laptop with a sticker that reads \"quota hill hammer\" on its lid", "target": "quota hill hammer"}
+{"epoch": 51, "prompt": "Graffiti on a brick wall spelling \"Moon Joker Motel\"", "target": "Moon Joker Motel"}
+{"epoch": 51, "prompt": "A storefront window with \"249 REEF SLATE\" painted on the glass", "target": "249 REEF SLATE"}
+{"epoch": 51, "prompt": "A coffee mug on a desk with \"flint wind harbor island east\" printed on its side", "target": "flint wind harbor island east"}
+{"epoch": 51, "prompt": "A vintage postcard with \"Bakery Walnut Exit Grape Umber\" printed along the top", "target": "Bakery Walnut Exit Grape Umber"}
+{"epoch": 52, "prompt": "A glass bottle with a paper label that says \"east\"", "target": "east"}
+{"epoch": 52, "prompt": "A wooden signpost in a forest with the words \"Walnut\" carved into it", "target": "Walnut"}
+{"epoch": 52, "prompt": "A storefront window with \"EXIT\" painted on the glass", "target": "EXIT"}
+{"epoch": 52, "prompt": "A cardboard box with \"motel tree\" stamped on the side", "target": "motel tree"}
+{"epoch": 52, "prompt": "A vintage postcard with \"Ridge North\" printed along the top", "target": "Ridge North"}
+{"epoch": 52, "prompt": "A protest banner held by a crowd that reads \"EAGLE YACHT OPERA\"", "target": "EAGLE YACHT OPERA"}
+{"epoch": 52, "prompt": "A coffee mug on a desk with \"igloo market ocean pencil\" printed on its side", "target": "igloo market ocean pencil"}
+{"epoch": 52, "prompt": "A glass bottle with a paper label that says \"Ladder Venue Yonder Kiwi Pixel\"", "target": "Ladder Venue Yonder Kiwi Pixel"}
+{"epoch": 53, "prompt": "A vintage postcard with \"quay\" printed along the top", "target": "quay"}
+{"epoch": 53, "prompt": "A chalkboard in a classroom with \"Fresh\" written in white chalk", "target": "Fresh"}
+{"epoch": 53, "prompt": "A road sign beside a highway that says \"DRAGON\"", "target": "DRAGON"}
+{"epoch": 53, "prompt": "A wooden door with a brass plate engraved with \"garden epoch rain\"", "target": "garden epoch rain"}
+{"epoch": 53, "prompt": "A baseball cap embroidered with \"Vine Juice Window\"", "target": "Vine Juice Window"}
+{"epoch": 53, "prompt": "A storefront window with \"URBAN RADAR NEST\" painted on the glass", "target": "URBAN RADAR NEST"}
+{"epoch": 53, "prompt": "A laptop with a sticker that reads \"hazel elm free fresh lake umbrella\" on its lid", "target": "hazel elm free fresh lake umbrella"}
+{"epoch": 53, "prompt": "A neon sign that says \"Royal Willow Sonic Umbrella Red Tree\" above a diner at night", "target": "Royal Willow Sonic Umbrella Red Tree"}
+{"epoch": 54, "prompt": "A wooden signpost in a forest with the words \"lucky\" carved into it", "target": "lucky"}
+{"epoch": 54, "prompt": "A chalkboard in a classroom with \"Harbor\" written in white chalk", "target": "Harbor"}
+{"epoch": 54, "prompt": "A storefront window with \"LUCKY\" painted on the glass", "target": "LUCKY"}
+{"epoch": 54, "prompt": "Graffiti on a brick wall spelling \"923 cedar\"", "target": "923 cedar"}
+{"epoch": 54, "prompt": "A laptop with a sticker that reads \"Sunny Ranch\" on its lid", "target": "Sunny Ranch"}
+{"epoch": 54, "prompt": "A road sign beside a highway that says \"MEADOW ZESTY CAFE\"", "target": "MEADOW ZESTY CAFE"}
+{"epoch": 54, "prompt": "A movie poster with the title \"zipper 190 royal karma north ultra\" in bold letters", "target": "zipper 190 royal karma north ultra"}
+{"epoch": 54, "prompt": "A birthday cake with \"Token North Magnet Canyon Cherry Quilt\" written in icing", "target": "Token North Magnet Canyon Cherry Quilt"}
+{"epoch": 55, "prompt": "A food truck with \"star\" painted on its side", "target": "star"}
+{"epoch": 55, "prompt": "A movie poster with the title \"Tunnel\" in bold letters", "target": "Tunnel"}
+{"epoch": 55, "prompt": "A storefront window with \"YIELD\" painted on the glass", "target": "YIELD"}
+{"epoch": 55, "prompt": "A vintage postcard with \"ocean feather violet\" printed along the top", "target": "ocean feather violet"}
+{"epoch": 55, "prompt": "A hardcover book lying on a table with the title \"125 Nest Ocean\" on its cover", "target": "125 Nest Ocean"}
+{"epoch": 55, "prompt": "A movie poster with the title \"SALE 238\" in bold letters", "target": "SALE 238"}
+{"epoch": 55, "prompt": "A hardcover book lying on a table with the title \"anchor yonder trail world\" on its cover", "target": "anchor yonder trail world"}
+{"epoch": 55, "prompt": "A baseball cap embroidered with \"Young Oyster Wagon Nurse Diner Elm\"", "target": "Young Oyster Wagon Nurse Diner Elm"}
+{"epoch": 56, "prompt": "A wooden door with a brass plate engraved with \"zipper\"", "target": "zipper"}
+{"epoch": 56, "prompt": "A baseball cap embroidered with \"Coffee\"", "target": "Coffee"}
+{"epoch": 56, "prompt": "A hardcover book lying on a table with the title \"BAKERY\" on its cover", "target": "BAKERY"}
+{"epoch": 56, "prompt": "A cardboard box with \"island wheat\" stamped on the side", "target": "island wheat"}
+{"epoch": 56, "prompt": "A wooden door with a brass plate engraved with \"Hotel 146 Walnut\"", "target": "Hotel 146 Walnut"}
+{"epoch": 56, "prompt": "A hardcover book lying on a table with the title \"BAKER BLOOM QUICK\" on its cover", "target": "BAKER BLOOM QUICK"}
+{"epoch": 56, "prompt": "A vintage postcard with \"frost lunar urban parrot 304 gold\" printed along the top", "target": "frost lunar urban parrot 304 gold"}
+{"epoch": 56, "prompt": "A birthday cake with \"Opal Hazel Bird Feather Tiger\" written in icing", "target": "Opal Hazel Bird Feather Tiger"}
+{"epoch": 57, "prompt": "A food truck with \"pixel\" painted on its side", "target": "pixel"}
+{"epoch": 57, "prompt": "Graffiti on a brick wall spelling \"News\"", "target": "News"}
+{"epoch": 57, "prompt": "A food truck with \"PINE\" painted on its side", "target": "PINE"}
+{"epoch": 57, "prompt": "A birthday cake with \"coffee bison jungle\" written in icing", "target": "coffee bison jungle"}
+{"epoch": 57, "prompt": "A newspaper front page with the headline \"504 Yacht\"", "target": "504 Yacht"}
+{"epoch": 57, "prompt": "A chalkboard in a classroom with \"BREEZE HARBOR\" written in white chalk", "target": "BREEZE HARBOR"}
+{"epoch": 57, "prompt": "A road sign beside a highway that says \"tiger road orbit garden\"", "target": "tiger road orbit garden"}
+{"epoch": 57, "prompt": "A movie poster with the title \"Island Ribbon Baker Nest Magnet\" in bold letters", "target": "Island Ribbon Baker Nest Magnet"}
+{"epoch": 58, "prompt": "A coffee mug on a desk with \"juice\" printed on its side", "target": "juice"}
+{"epoch": 58, "prompt": "A movie poster with the title \"Star\" in bold letters", "target": "Star"}
+{"epoch": 58, "prompt": "A wooden door with a brass plate engraved with \"ZIPPER\"", "target": "ZIPPER"}
+{"epoch": 58, "prompt": "A wooden signpost in a forest with the words \"quota bridge\" carved into it", "target": "quota bridge"}
+{"epoch": 58, "prompt": "A glass bottle with a paper label that says \"Eagle Orbit\"", "target": "Eagle Orbit"}
+{"epoch": 58, "prompt": "A chalkboard in a classroom with \"DUNE ACORN\" written in white chalk", "target": "DUNE ACORN"}
+{"epoch": 58, "prompt": "A vintage postcard with \"total market reef lake\" printed along the top", "target": "total market reef lake"}
+{"epoch": 58, "prompt": "A neon sign that says \"Echo Night Quartz Acorn Image\" above a diner at night", "target": "Echo Night Quartz Acorn Image"}
+{"epoch": 59, "prompt": "A road sign beside a highway that says \"elm\"", "target": "elm"}
+{"epoch": 59, "prompt": "A coffee mug on a desk with \"Heron\" printed on its side", "target": "Heron"}
+{"epoch": 59, "prompt": "A street billboard that reads \"FRESH\" against a blue sky", "target": "FRESH"}
+{"epoch": 59, "prompt": "Graffiti on a brick wall spelling \"dune island pepper\"", "target": "dune island pepper"}
+{"epoch": 59, "prompt": "A movie poster with the title \"Violet Ocean Team\" in bold letters", "target": "Violet Ocean Team"}
+{"epoch": 59, "prompt": "A newspaper front page with the headline \"TEAM PARTY\"", "target": "TEAM PARTY"}
+{"epoch": 59, "prompt": "A neon sign that says \"party cabin 258 vivid\" above a diner at night", "target": "party cabin 258 vivid"}
+{"epoch": 59, "prompt": "A baseball cap embroidered with \"Tower Union Party Raven Ember Cloud\"", "target": "Tower Union Party Raven Ember Cloud"}
+{"epoch": 60, "prompt": "A hardcover book lying on a table with the title \"iris\" on its cover", "target": "iris"}
+{"epoch": 60, "prompt": "A baseball cap embroidered with \"Ultra\"", "target": "Ultra"}
+{"epoch": 60, "prompt": "A newspaper front page with the headline \"RABBIT\"", "target": "RABBIT"}
+{"epoch": 60, "prompt": "A whiteboard in an office with \"window baker field\" written in blue marker", "target": "window baker field"}
+{"epoch": 60, "prompt": "A white t-shirt with \"Prism World\" printed across the chest", "target": "Prism World"}
+{"epoch": 60, "prompt": "A road sign beside a highway that says \"SALE COBALT\"", "target": "SALE COBALT"}
+{"epoch": 60, "prompt": "A road sign beside a highway that says \"rocket oyster nest gold prism\"", "target": "rocket oyster nest gold prism"}
+{"epoch": 60, "prompt": "A baseball cap embroidered with \"Whistle Club Noodle Cactus Magnet\"", "target": "Whistle Club Noodle Cactus Magnet"}
+{"epoch": 61, "prompt": "A whiteboard in an office with \"echo\" written in blue marker", "target": "echo"}
+{"epoch": 61, "prompt": "A food truck with \"Unity\" painted on its side", "target": "Unity"}
+{"epoch": 61, "prompt": "A movie poster with the title \"WAVE\" in bold letters", "target": "WAVE"}
+{"epoch": 61, "prompt": "A white t-shirt with \"rose metro glacier\" printed across the chest", "target": "rose metro glacier"}
+{"epoch": 61, "prompt": "A road sign beside a highway that says \"Window Cedar Bison\"", "target": "Window Cedar Bison"}
+{"epoch": 61, "prompt": "A glass bottle with a paper label that says \"BOOK SLATE\"", "target": "BOOK SLATE"}
+{"epoch": 61, "prompt": "A handwritten sticky note on a fridge that says \"forest parrot candle game world\"", "target": "forest parrot candle game world"}
+{"epoch": 61, "prompt": "A storefront window with \"Magic Shop Blue Cinema Globe\" painted on the glass", "target": "Magic Shop Blue Cinema Globe"}
+{"epoch": 62, "prompt": "A cardboard box with \"magic\" stamped on the side", "target": "magic"}
+{"epoch": 62, "prompt": "A handwritten sticky note on a fridge that says \"Daisy\"", "target": "Daisy"}
+{"epoch": 62, "prompt": "A road sign beside a highway that says \"HOPE\"", "target": "HOPE"}
+{"epoch": 62, "prompt": "A wooden door with a brass plate engraved with \"ivory road 418\"", "target": "ivory road 418"}
+{"epoch": 62, "prompt": "A laptop with a sticker that reads \"Home Wheat Nurse\" on its lid", "target": "Home Wheat Nurse"}
+{"epoch": 62, "prompt": "A street billboard that reads \"YONDER HOME DRAGON\" against a blue sky", "target": "YONDER HOME DRAGON"}
+{"epoch": 62, "prompt": "A cardboard box with \"island 392 vivid quota urban song\" stamped on the side", "target": "island 392 vivid quota urban song"}
+{"epoch": 62, "prompt": "A handwritten sticky note on a fridge that says \"Wharf Ivory 438 Parrot Quilt Hazel\"", "target": "Wharf Ivory 438 Parrot Quilt Hazel"}
+{"epoch": 63, "prompt": "A hardcover book lying on a table with the title \"jacket\" on its cover", "target": "jacket"}
+{"epoch": 63, "prompt": "A vintage postcard with \"Beacon\" printed along the top", "target": "Beacon"}
+{"epoch": 63, "prompt": "A wooden signpost in a forest with the words \"IMAGE\" carved into it", "target": "IMAGE"}
+{"epoch": 63, "prompt": "A laptop with a sticker that reads \"ember zesty fresh\" on its lid", "target": "ember zesty fresh"}
+{"epoch": 63, "prompt": "A cardboard box with \"Atlas Bison Pencil\" stamped on the side", "target": "Atlas Bison Pencil"}
+{"epoch": 63, "prompt": "A protest banner held by a crowd that reads \"PLAZA YONDER PENCIL\"", "target": "PLAZA YONDER PENCIL"}
+{"epoch": 63, "prompt": "A newspaper front page with the headline \"igloo whistle 36 quest\"", "target": "igloo whistle 36 quest"}
+{"epoch": 63, "prompt": "A movie poster with the title \"Wheat Basket Sunny Time\" in bold letters", "target": "Wheat Basket Sunny Time"}
+{"epoch": 64, "prompt": "A cardboard box with \"bakery\" stamped on the side", "target": "bakery"}
+{"epoch": 64, "prompt": "A food truck with \"Bistro\" painted on its side", "target": "Bistro"}
+{"epoch": 64, "prompt": "A vintage postcard with \"FALCON\" printed along the top", "target": "FALCON"}
+{"epoch": 64, "prompt": "A whiteboard in an office with \"night home\" written in blue marker", "target": "night home"}
+{"epoch": 64, "prompt": "A glass bottle with a paper label that says \"Bistro Candle\"", "target": "Bistro Candle"}
+{"epoch": 64, "prompt": "A vintage postcard with \"ROAD RAIN 545\" printed along the top", "target": "ROAD RAIN 545"}
+{"epoch": 64, "prompt": "A road sign beside a highway that says \"joker nectar motel river ultra\"", "target": "joker nectar motel river ultra"}
+{"epoch": 64, "prompt": "A protest banner held by a crowd that reads \"Ginger Cedar Book Zebra\"", "target": "Ginger Cedar Book Zebra"}
+{"epoch": 65, "prompt": "A food truck with \"eagle\" painted on its side", "target": "eagle"}
+{"epoch": 65, "prompt": "A chalkboard in a classroom with \"Mango\" written in white chalk", "target": "Mango"}
+{"epoch": 65, "prompt": "A movie poster with the title \"KARMA\" in bold letters", "target": "KARMA"}
+{"epoch": 65, "prompt": "A vintage postcard with \"igloo ridge sonic\" printed along the top", "target": "igloo ridge sonic"}
+{"epoch": 65, "prompt": "A baseball cap embroidered with \"Slate Prism South\"", "target": "Slate Prism South"}
+{"epoch": 65, "prompt": "A whiteboard in an office with \"LOTUS QUILT\" written in blue marker", "target": "LOTUS QUILT"}
+{"epoch": 65, "prompt": "A newspaper front page with the headline \"field willow south open home east\"", "target": "field willow south open home east"}
+{"epoch": 65, "prompt": "A food truck with \"Bird Vine Garden Yarn Nest\" painted on its side", "target": "Bird Vine Garden Yarn Nest"}
+{"epoch": 66, "prompt": "A birthday cake with \"jasper\" written in icing", "target": "jasper"}
+{"epoch": 66, "prompt": "A laptop with a sticker that reads \"Wind\" on its lid", "target": "Wind"}
+{"epoch": 66, "prompt": "A storefront window with \"YONDER\" painted on the glass", "target": "YONDER"}
+{"epoch": 66, "prompt": "A white t-shirt with \"lucky jasper 494\" printed across the chest", "target": "lucky jasper 494"}
+{"epoch": 66, "prompt": "A laptop with a sticker that reads \"Bistro Baker\" on its lid", "target": "Bistro Baker"}
+{"epoch": 66, "prompt": "A baseball cap embroidered with \"PARROT 670\"", "target": "PARROT 670"}
+{"epoch": 66, "prompt": "A cardboard box with \"yacht amber jungle whistle\" stamped on the side", "target": "yacht amber jungle whistle"}
+{"epoch": 66, "prompt": "A subway station wall with a tiled sign reading \"Salmon World Earth Guitar 74\"", "target": "Salmon World Earth Guitar 74"}
+{"epoch": 67, "prompt": "A white t-shirt with \"ultra\" printed across the chest", "target": "ultra"}
+{"epoch": 67, "prompt": "A newspaper front page with the headline \"Open\"", "target": "Open"}
+{"epoch": 67, "prompt": "A hardcover book lying on a table with the title \"FOREST\" on its cover", "target": "FOREST"}
+{"epoch": 67, "prompt": "A newspaper front page with the headline \"world parrot igloo\"", "target": "world parrot igloo"}
+{"epoch": 67, "prompt": "A newspaper front page with the headline \"Yonder Time Desert\"", "target": "Yonder Time Desert"}
+{"epoch": 67, "prompt": "A chalkboard in a classroom with \"HILL PARROT\" written in white chalk", "target": "HILL PARROT"}
+{"epoch": 67, "prompt": "A wooden signpost in a forest with the words \"queen zesty tide sunset napkin\" carved into it", "target": "queen zesty tide sunset napkin"}
+{"epoch": 67, "prompt": "A neon sign that says \"Maple Parrot Ladder Cherry\" above a diner at night", "target": "Maple Parrot Ladder Cherry"}
+{"epoch": 68, "prompt": "A hardcover book lying on a table with the title \"zebra\" on its cover", "target": "zebra"}
+{"epoch": 68, "prompt": "A wooden door with a brass plate engraved with \"Quiver\"", "target": "Quiver"}
+{"epoch": 68, "prompt": "Graffiti on a brick wall spelling \"NOODLE\"", "target": "NOODLE"}
+{"epoch": 68, "prompt": "A vintage postcard with \"lotus zenith\" printed along the top", "target": "lotus zenith"}
+{"epoch": 68, "prompt": "A whiteboard in an office with \"Green Pepper Echo\" written in blue marker", "target": "Green Pepper Echo"}
+{"epoch": 68, "prompt": "A road sign beside a highway that says \"NORTH DOLPHIN\"", "target": "NORTH DOLPHIN"}
+{"epoch": 68, "prompt": "A coffee mug on a desk with \"island glacier bamboo magic pixel urban\" printed on its side", "target": "island glacier bamboo magic pixel urban"}
+{"epoch": 68, "prompt": "A wooden door with a brass plate engraved with \"West Heron Velvet Dune Motel Arrow\"", "target": "West Heron Velvet Dune Motel Arrow"}
+{"epoch": 69, "prompt": "Graffiti on a brick wall spelling \"bamboo\"", "target": "bamboo"}
+{"epoch": 69, "prompt": "A birthday cake with \"Nectar\" written in icing", "target": "Nectar"}
+{"epoch": 69, "prompt": "A coffee mug on a desk with \"SONIC\" printed on its side", "target": "SONIC"}
+{"epoch": 69, "prompt": "A baseball cap embroidered with \"ranch radar\"", "target": "ranch radar"}
+{"epoch": 69, "prompt": "A wooden door with a brass plate engraved with \"Walnut Bridge Anchor\"", "target": "Walnut Bridge Anchor"}
+{"epoch": 69, "prompt": "A food truck with \"587 FOSSIL\" painted on its side", "target": "587 FOSSIL"}
+{"epoch": 69, "prompt": "A baseball cap embroidered with \"window wharf ivory ladder gleam baker\"", "target": "window wharf ivory ladder gleam baker"}
+{"epoch": 69, "prompt": "A white t-shirt with \"Quartz Usher Game Field Fresh\" printed across the chest", "target": "Quartz Usher Game Field Fresh"}
+{"epoch": 70, "prompt": "A food truck with \"walnut\" painted on its side", "target": "walnut"}
+{"epoch": 70, "prompt": "Graffiti on a brick wall spelling \"Quiet\"", "target": "Quiet"}
+{"epoch": 70, "prompt": "A baseball cap embroidered with \"FLAME\"", "target": "FLAME"}
+{"epoch": 70, "prompt": "Graffiti on a brick wall spelling \"south willow 956\"", "target": "south willow 956"}
+{"epoch": 70, "prompt": "A neon sign that says \"Umber Total Zesty\" above a diner at night", "target": "Umber Total Zesty"}
+{"epoch": 70, "prompt": "A neon sign that says \"URBAN TUNNEL\" above a diner at night", "target": "URBAN TUNNEL"}
+{"epoch": 70, "prompt": "A laptop with a sticker that reads \"fish sunset saddle free oyster\" on its lid", "target": "fish sunset saddle free oyster"}
+{"epoch": 70, "prompt": "A whiteboard in an office with \"Bird Velvet Vapor Field\" written in blue marker", "target": "Bird Velvet Vapor Field"}
+{"epoch": 71, "prompt": "A street billboard that reads \"magic\" against a blue sky", "target": "magic"}
+{"epoch": 71, "prompt": "A birthday cake with \"Meadow\" written in icing", "target": "Meadow"}
+{"epoch": 71, "prompt": "A protest banner held by a crowd that reads \"SNOW\"", "target": "SNOW"}
+{"epoch": 71, "prompt": "A hardcover book lying on a table with the title \"song jacket\" on its cover", "target": "song jacket"}
+{"epoch": 71, "prompt": "A baseball cap embroidered with \"Quilt Moon Reef\"", "target": "Quilt Moon Reef"}
+{"epoch": 71, "prompt": "A movie poster with the title \"NOBLE JEWEL XENON\" in bold letters", "target": "NOBLE JEWEL XENON"}
+{"epoch": 71, "prompt": "A neon sign that says \"ribbon news total vine\" above a diner at night", "target": "ribbon news total vine"}
+{"epoch": 71, "prompt": "A street billboard that reads \"Acorn Ferry Blue Zesty Hotel Ivory\" against a blue sky", "target": "Acorn Ferry Blue Zesty Hotel Ivory"}
+{"epoch": 72, "prompt": "A protest banner held by a crowd that reads \"wharf\"", "target": "wharf"}
+{"epoch": 72, "prompt": "A birthday cake with \"Salmon\" written in icing", "target": "Salmon"}
+{"epoch": 72, "prompt": "A hardcover book lying on a table with the title \"FERRY\" on its cover", "target": "FERRY"}
+{"epoch": 72, "prompt": "A subway station wall with a tiled sign reading \"forest grand\"", "target": "forest grand"}
+{"epoch": 72, "prompt": "A handwritten sticky note on a fridge that says \"Team Light\"", "target": "Team Light"}
+{"epoch": 72, "prompt": "A road sign beside a highway that says \"SPARK INLET\"", "target": "SPARK INLET"}
+{"epoch": 72, "prompt": "A birthday cake with \"exit echo maple zipper\" written in icing", "target": "exit echo maple zipper"}
+{"epoch": 72, "prompt": "A storefront window with \"Bakery Jacket Bison Zebra Token Depot\" painted on the glass", "target": "Bakery Jacket Bison Zebra Token Depot"}
+{"epoch": 73, "prompt": "A handwritten sticky note on a fridge that says \"lucky\"", "target": "lucky"}
+{"epoch": 73, "prompt": "A road sign beside a highway that says \"Bridge\"", "target": "Bridge"}
+{"epoch": 73, "prompt": "A whiteboard in an office with \"VELVET\" written in blue marker", "target": "VELVET"}
+{"epoch": 73, "prompt": "A wooden signpost in a forest with the words \"quartz total\" carved into it", "target": "quartz total"}
+{"epoch": 73, "prompt": "A food truck with \"Cobalt Club Reef\" painted on its side", "target": "Cobalt Club Reef"}
+{"epoch": 73, "prompt": "A road sign beside a highway that says \"KOALA NORTH GAME\"", "target": "KOALA NORTH GAME"}
+{"epoch": 73, "prompt": "A road sign beside a highway that says \"bird 192 urchin orange saddle bison\"", "target": "bird 192 urchin orange saddle bison"}
+{"epoch": 73, "prompt": "A movie poster with the title \"Tiger Party Umbrella Storm Bakery\" in bold letters", "target": "Tiger Party Umbrella Storm Bakery"}
+{"epoch": 74, "prompt": "A subway station wall with a tiled sign reading \"harbor\"", "target": "harbor"}
+{"epoch": 74, "prompt": "A white t-shirt with \"Knack\" printed across the chest", "target": "Knack"}
+{"epoch": 74, "prompt": "A wooden signpost in a forest with the words \"QUEEN\" carved into it", "target": "QUEEN"}
+{"epoch": 74, "prompt": "A road sign beside a highway that says \"gold sunset eagle\"", "target": "gold sunset eagle"}
+{"epoch": 74, "prompt": "A movie poster with the title \"Ocean Lake Trail\" in bold letters", "target": "Ocean Lake Trail"}
+{"epoch": 74, "prompt": "A newspaper front page with the headline \"EAGLE BLUE\"", "target": "EAGLE BLUE"}
+{"epoch": 74, "prompt": "A cardboard box with \"lake eagle depot exit maple saddle\" stamped on the side", "target": "lake eagle depot exit maple saddle"}
+{"epoch": 74, "prompt": "A hardcover book lying on a table with the title \"Night Yacht Lemon Quiver\" on its cover", "target": "Night Yacht Lemon Quiver"}
+{"epoch": 75, "prompt": "A handwritten sticky note on a fridge that says \"prism\"", "target": "prism"}
+{"epoch": 75, "prompt": "A street billboard that reads \"Wagon\" against a blue sky", "target": "Wagon"}
+{"epoch": 75, "prompt": "A storefront window with \"TEAM\" painted on the glass", "target": "TEAM"}
+{"epoch": 75, "prompt": "A handwritten sticky note on a fridge that says \"yellow juice elm\"", "target": "yellow juice elm"}
+{"epoch": 75, "prompt": "A subway station wall with a tiled sign reading \"Blue Garden Sale\"", "target": "Blue Garden Sale"}
+{"epoch": 75, "prompt": "A white t-shirt with \"BAKERY ORANGE SNOW\" printed across the chest", "target": "BAKERY ORANGE SNOW"}
+{"epoch": 75, "prompt": "A subway station wall with a tiled sign reading \"love film joker east depot\"", "target": "love film joker east depot"}
+{"epoch": 75, "prompt": "A glass bottle with a paper label that says \"Light Cabin Urchin Salon\"", "target": "Light Cabin Urchin Salon"}
+{"epoch": 76, "prompt": "A protest banner held by a crowd that reads \"wagon\"", "target": "wagon"}
+{"epoch": 76, "prompt": "A neon sign that says \"Quota\" above a diner at night", "target": "Quota"}
+{"epoch": 76, "prompt": "A baseball cap embroidered with \"FOSSIL\"", "target": "FOSSIL"}
+{"epoch": 76, "prompt": "A whiteboard in an office with \"grand jasper raven\" written in blue marker", "target": "grand jasper raven"}
+{"epoch": 76, "prompt": "A handwritten sticky note on a fridge that says \"Nurse Zipper Coffee\"", "target": "Nurse Zipper Coffee"}
+{"epoch": 76, "prompt": "A laptop with a sticker that reads \"MARKET LUCKY\" on its lid", "target": "MARKET LUCKY"}
+{"epoch": 76, "prompt": "A wooden signpost in a forest with the words \"pine globe yarn vapor karma\" carved into it", "target": "pine globe yarn vapor karma"}
+{"epoch": 76, "prompt": "A cardboard box with \"Wind Orbit Field Igloo Grain Zenith\" stamped on the side", "target": "Wind Orbit Field Igloo Grain Zenith"}
+{"epoch": 77, "prompt": "A wooden signpost in a forest with the words \"amber\" carved into it", "target": "amber"}
+{"epoch": 77, "prompt": "A protest banner held by a crowd that reads \"Tree\"", "target": "Tree"}
+{"epoch": 77, "prompt": "A food truck with \"RIVER\" painted on its side", "target": "RIVER"}
+{"epoch": 77, "prompt": "A neon sign that says \"song 651\" above a diner at night", "target": "song 651"}
+{"epoch": 77, "prompt": "A coffee mug on a desk with \"Thunder Yarn\" printed on its side", "target": "Thunder Yarn"}
+{"epoch": 77, "prompt": "A handwritten sticky note on a fridge that says \"SPARK MAGNET\"", "target": "SPARK MAGNET"}
+{"epoch": 77, "prompt": "A coffee mug on a desk with \"lake exit quest night xenon coffee\" printed on its side", "target": "lake exit quest night xenon coffee"}
+{"epoch": 77, "prompt": "A street billboard that reads \"Sunset Napkin Opera 703 Water\" against a blue sky", "target": "Sunset Napkin Opera 703 Water"}
+{"epoch": 78, "prompt": "A newspaper front page with the headline \"home\"", "target": "home"}
+{"epoch": 78, "prompt": "A cardboard box with \"Fossil\" stamped on the side", "target": "Fossil"}
+{"epoch": 78, "prompt": "A chalkboard in a classroom with \"TREE\" written in white chalk", "target": "TREE"}
+{"epoch": 78, "prompt": "A baseball cap embroidered with \"velvet canyon\"", "target": "velvet canyon"}
+{"epoch": 78, "prompt": "A handwritten sticky note on a fridge that says \"Dragon Knack\"", "target": "Dragon Knack"}
+{"epoch": 78, "prompt": "A vintage postcard with \"325 NOODLE\" printed along the top", "target": "325 NOODLE"}
+{"epoch": 78, "prompt": "A laptop with a sticker that reads \"ultra moon button zesty\" on its lid", "target": "ultra moon button zesty"}
+{"epoch": 78, "prompt": "A street billboard that reads \"Venue Jelly Prism Honey\" against a blue sky", "target": "Venue Jelly Prism Honey"}
+{"epoch": 79, "prompt": "A subway station wall with a tiled sign reading \"tiger\"", "target": "tiger"}
+{"epoch": 79, "prompt": "A hardcover book lying on a table with the title \"Cactus\" on its cover", "target": "Cactus"}
+{"epoch": 79, "prompt": "A storefront window with \"YELLOW\" painted on the glass", "target": "YELLOW"}
+{"epoch": 79, "prompt": "A street billboard that reads \"storm ranch\" against a blue sky", "target": "storm ranch"}
+{"epoch": 79, "prompt": "A glass bottle with a paper label that says \"Plaza Game Storm\"", "target": "Plaza Game Storm"}
+{"epoch": 79, "prompt": "A neon sign that says \"KITTEN BIRD URCHIN\" above a diner at night", "target": "KITTEN BIRD URCHIN"}
+{"epoch": 79, "prompt": "A newspaper front page with the headline \"storm magic jade sonic rain\"", "target": "storm magic jade sonic rain"}
+{"epoch": 79, "prompt": "A laptop with a sticker that reads \"Pixel Cobalt Echo Epoch\" on its lid", "target": "Pixel Cobalt Echo Epoch"}
+{"epoch": 80, "prompt": "A hardcover book lying on a table with the title \"star\" on its cover", "target": "star"}
+{"epoch": 80, "prompt": "A laptop with a sticker that reads \"Oyster\" on its lid", "target": "Oyster"}
+{"epoch": 80, "prompt": "A chalkboard in a classroom with \"TULIP\" written in white chalk", "target": "TULIP"}
+{"epoch": 80, "prompt": "A wooden door with a brass plate engraved with \"kettle film\"", "target": "kettle film"}
+{"epoch": 80, "prompt": "A chalkboard in a classroom with \"Ultra Total Kelp\" written in white chalk", "target": "Ultra Total Kelp"}
+{"epoch": 80, "prompt": "A street billboard that reads \"HOME HAZEL 889\" against a blue sky", "target": "HOME HAZEL 889"}
+{"epoch": 80, "prompt": "A handwritten sticky note on a fridge that says \"green water magic karma\"", "target": "green water magic karma"}
+{"epoch": 80, "prompt": "A wooden door with a brass plate engraved with \"Cherry West Sunset Ultra Pixel\"", "target": "Cherry West Sunset Ultra Pixel"}
+{"epoch": 81, "prompt": "A protest banner held by a crowd that reads \"magnet\"", "target": "magnet"}
+{"epoch": 81, "prompt": "Graffiti on a brick wall spelling \"Game\"", "target": "Game"}
+{"epoch": 81, "prompt": "A protest banner held by a crowd that reads \"STORM\"", "target": "STORM"}
+{"epoch": 81, "prompt": "A white t-shirt with \"86 canyon elm\" printed across the chest", "target": "86 canyon elm"}
+{"epoch": 81, "prompt": "A coffee mug on a desk with \"Quiet Ocean Game\" printed on its side", "target": "Quiet Ocean Game"}
+{"epoch": 81, "prompt": "A birthday cake with \"FALCON 172\" written in icing", "target": "FALCON 172"}
+{"epoch": 81, "prompt": "A newspaper front page with the headline \"grand spark magnet tunnel hope acorn\"", "target": "grand spark magnet tunnel hope acorn"}
+{"epoch": 81, "prompt": "A whiteboard in an office with \"Violet Koala Saddle Token\" written in blue marker", "target": "Violet Koala Saddle Token"}
+{"epoch": 82, "prompt": "A street billboard that reads \"ocean\" against a blue sky", "target": "ocean"}
+{"epoch": 82, "prompt": "A birthday cake with \"Rose\" written in icing", "target": "Rose"}
+{"epoch": 82, "prompt": "A road sign beside a highway that says \"SADDLE\"", "target": "SADDLE"}
+{"epoch": 82, "prompt": "A subway station wall with a tiled sign reading \"oyster 272 prism\"", "target": "oyster 272 prism"}
+{"epoch": 82, "prompt": "A hardcover book lying on a table with the title \"Iris Napkin\" on its cover", "target": "Iris Napkin"}
+{"epoch": 82, "prompt": "Graffiti on a brick wall spelling \"CLUB ROAD QUARTZ\"", "target": "CLUB ROAD QUARTZ"}
+{"epoch": 82, "prompt": "A neon sign that says \"hill forest market desert urban depot\" above a diner at night", "target": "hill forest market desert urban depot"}
+{"epoch": 82, "prompt": "A neon sign that says \"Cloud Quota Grain 221 Lake South\" above a diner at night", "target": "Cloud Quota Grain 221 Lake South"}
+{"epoch": 83, "prompt": "A neon sign that says \"planet\" above a diner at night", "target": "planet"}
+{"epoch": 83, "prompt": "A storefront window with \"Rain\" painted on the glass", "target": "Rain"}
+{"epoch": 83, "prompt": "A neon sign that says \"OCEAN\" above a diner at night", "target": "OCEAN"}
+{"epoch": 83, "prompt": "A white t-shirt with \"trail silver garden\" printed across the chest", "target": "trail silver garden"}
+{"epoch": 83, "prompt": "A protest banner held by a crowd that reads \"Canyon Echo\"", "target": "Canyon Echo"}
+{"epoch": 83, "prompt": "A wooden signpost in a forest with the words \"605 APPLE SUNNY\" carved into it", "target": "605 APPLE SUNNY"}
+{"epoch": 83, "prompt": "A wooden door with a brass plate engraved with \"571 dune umber almond ember\"", "target": "571 dune umber almond ember"}
+{"epoch": 83, "prompt": "A storefront window with \"Ivory Tulip Kettle Juice\" painted on the glass", "target": "Ivory Tulip Kettle Juice"}
+{"epoch": 84, "prompt": "A vintage postcard with \"hill\" printed along the top", "target": "hill"}
+{"epoch": 84, "prompt": "A street billboard that reads \"Basket\" against a blue sky", "target": "Basket"}
+{"epoch": 84, "prompt": "A food truck with \"TOKEN\" painted on its side", "target": "TOKEN"}
+{"epoch": 84, "prompt": "A hardcover book lying on a table with the title \"ivory candle young\" on its cover", "target": "ivory candle young"}
+{"epoch": 84, "prompt": "Graffiti on a brick wall spelling \"Napkin Kiosk\"", "target": "Napkin Kiosk"}
+{"epoch": 84, "prompt": "A food truck with \"BREEZE LIGHT DELTA\" painted on its side", "target": "BREEZE LIGHT DELTA"}
+{"epoch": 84, "prompt": "A coffee mug on a desk with \"fish whistle noble home pixel\" printed on its side", "target": "fish whistle noble home pixel"}
+{"epoch": 84, "prompt": "A glass bottle with a paper label that says \"Ridge River Kitten Island\"", "target": "Ridge River Kitten Island"}
+{"epoch": 85, "prompt": "A coffee mug on a desk with \"pine\" printed on its side", "target": "pine"}
+{"epoch": 85, "prompt": "A coffee mug on a desk with \"Jelly\" printed on its side", "target": "Jelly"}
+{"epoch": 85, "prompt": "A hardcover book lying on a table with the title \"BASKET\" on its cover", "target": "BASKET"}
+{"epoch": 85, "prompt": "A road sign beside a highway that says \"karma orbit kelp\"", "target": "karma orbit kelp"}
+{"epoch": 85, "prompt": "A subway station wall with a tiled sign reading \"Bakery Jelly Tulip\"", "target": "Bakery Jelly Tulip"}
+{"epoch": 85, "prompt": "A whiteboard in an office with \"MAPLE RIBBON\" written in blue marker", "target": "MAPLE RIBBON"}
+{"epoch": 85, "prompt": "A laptop with a sticker that reads \"spark south 654 dragon prism\" on its lid", "target": "spark south 654 dragon prism"}
+{"epoch": 85, "prompt": "A white t-shirt with \"Fish Tunnel Omega Yacht Blue 662\" printed across the chest", "target": "Fish Tunnel Omega Yacht Blue 662"}
+{"epoch": 86, "prompt": "A handwritten sticky note on a fridge that says \"kitten\"", "target": "kitten"}
+{"epoch": 86, "prompt": "A newspaper front page with the headline \"Velvet\"", "target": "Velvet"}
+{"epoch": 86, "prompt": "A chalkboard in a classroom with \"JOKER\" written in white chalk", "target": "JOKER"}
+{"epoch": 86, "prompt": "A cardboard box with \"delta token\" stamped on the side", "target": "delta token"}
+{"epoch": 86, "prompt": "A birthday cake with \"Quartz Total\" written in icing", "target": "Quartz Total"}
+{"epoch": 86, "prompt": "A subway station wall with a tiled sign reading \"TULIP HILL BAKERY\"", "target": "TULIP HILL BAKERY"}
+{"epoch": 86, "prompt": "A cardboard box with \"opal tower quick maple spark\" stamped on the side", "target": "opal tower quick maple spark"}
+{"epoch": 86, "prompt": "A glass bottle with a paper label that says \"Hotel Yarn Jasper Pencil\"", "target": "Hotel Yarn Jasper Pencil"}
+{"epoch": 87, "prompt": "A white t-shirt with \"engine\" printed across the chest", "target": "engine"}
+{"epoch": 87, "prompt": "A hardcover book lying on a table with the title \"Film\" on its cover", "target": "Film"}
+{"epoch": 87, "prompt": "A birthday cake with \"WEST\" written in icing", "target": "WEST"}
+{"epoch": 87, "prompt": "A hardcover book lying on a table with the title \"grape ridge igloo\" on its cover", "target": "grape ridge igloo"}
+{"epoch": 87, "prompt": "A food truck with \"Grand 753\" painted on its side", "target": "Grand 753"}
+{"epoch": 87, "prompt": "A road sign beside a highway that says \"HILL ZONE RAIN\"", "target": "HILL ZONE RAIN"}
+{"epoch": 87, "prompt": "A road sign beside a highway that says \"image hotel reef lodge glacier almond\"", "target": "image hotel reef lodge glacier almond"}
+{"epoch": 87, "prompt": "A neon sign that says \"Venue Wagon Magic Gold Mist\" above a diner at night", "target": "Venue Wagon Magic Gold Mist"}
+{"epoch": 88, "prompt": "A birthday cake with \"omega\" written in icing", "target": "omega"}
+{"epoch": 88, "prompt": "A chalkboard in a classroom with \"Night\" written in white chalk", "target": "Night"}
+{"epoch": 88, "prompt": "A food truck with \"OPAL\" painted on its side", "target": "OPAL"}
+{"epoch": 88, "prompt": "A storefront window with \"637 cobalt\" painted on the glass", "target": "637 cobalt"}
+{"epoch": 88, "prompt": "A chalkboard in a classroom with \"Grain Lucky\" written in white chalk", "target": "Grain Lucky"}
+{"epoch": 88, "prompt": "A cardboard box with \"APPLE FRESH\" stamped on the side", "target": "APPLE FRESH"}
+{"epoch": 88, "prompt": "A birthday cake with \"light total nurse yogurt\" written in icing", "target": "light total nurse yogurt"}
+{"epoch": 88, "prompt": "A whiteboard in an office with \"163 Tulip Red Apple Entry\" written in blue marker", "target": "163 Tulip Red Apple Entry"}
+{"epoch": 89, "prompt": "A coffee mug on a desk with \"blue\" printed on its side", "target": "blue"}
+{"epoch": 89, "prompt": "A neon sign that says \"Kiwi\" above a diner at night", "target": "Kiwi"}
+{"epoch": 89, "prompt": "A birthday cake with \"INLET\" written in icing", "target": "INLET"}
+{"epoch": 89, "prompt": "A wooden signpost in a forest with the words \"drift olive\" carved into it", "target": "drift olive"}
+{"epoch": 89, "prompt": "A wooden door with a brass plate engraved with \"Oasis Kettle Spark\"", "target": "Oasis Kettle Spark"}
+{"epoch": 89, "prompt": "A neon sign that says \"STORM KARMA\" above a diner at night", "target": "STORM KARMA"}
+{"epoch": 89, "prompt": "A laptop with a sticker that reads \"raven union love hope\" on its lid", "target": "raven union love hope"}
+{"epoch": 89, "prompt": "A wooden door with a brass plate engraved with \"Tiger Heron Hill Lunar\"", "target": "Tiger Heron Hill Lunar"}
+{"epoch": 90, "prompt": "A birthday cake with \"quartz\" written in icing", "target": "quartz"}
+{"epoch": 90, "prompt": "A wooden door with a brass plate engraved with \"Love\"", "target": "Love"}
+{"epoch": 90, "prompt": "A storefront window with \"TOTAL\" painted on the glass", "target": "TOTAL"}
+{"epoch": 90, "prompt": "A movie poster with the title \"joker index\" in bold letters", "target": "joker index"}
+{"epoch": 90, "prompt": "A birthday cake with \"Hotel 538\" written in icing", "target": "Hotel 538"}
+{"epoch": 90, "prompt": "A glass bottle with a paper label that says \"PENCIL NAPKIN\"", "target": "PENCIL NAPKIN"}
+{"epoch": 90, "prompt": "A coffee mug on a desk with \"apple window acorn grape\" printed on its side", "target": "apple window acorn grape"}
+{"epoch": 90, "prompt": "A white t-shirt with \"Guitar Bird Meadow Ranch Cobalt Quiver\" printed across the chest", "target": "Guitar Bird Meadow Ranch Cobalt Quiver"}
+{"epoch": 91, "prompt": "A vintage postcard with \"ocean\" printed along the top", "target": "ocean"}
+{"epoch": 91, "prompt": "A cardboard box with \"Meadow\" stamped on the side", "target": "Meadow"}
+{"epoch": 91, "prompt": "A road sign beside a highway that says \"LANTERN\"", "target": "LANTERN"}
+{"epoch": 91, "prompt": "A white t-shirt with \"koala jewel forest\" printed across the chest", "target": "koala jewel forest"}
+{"epoch": 91, "prompt": "A glass bottle with a paper label that says \"Vapor 353\"", "target": "Vapor 353"}
+{"epoch": 91, "prompt": "A neon sign that says \"OPAL CASTLE WEST\" above a diner at night", "target": "OPAL CASTLE WEST"}
+{"epoch": 91, "prompt": "A vintage postcard with \"890 lunar kelp jacket song spark\" printed along the top", "target": "890 lunar kelp jacket song spark"}
+{"epoch": 91, "prompt": "A food truck with \"Jungle Iris Hazel Jade Cherry Time\" painted on its side", "target": "Jungle Iris Hazel Jade Cherry Time"}
+{"epoch": 92, "prompt": "A coffee mug on a desk with \"vine\" printed on its side", "target": "vine"}
+{"epoch": 92, "prompt": "A cardboard box with \"Kiwi\" stamped on the side", "target": "Kiwi"}
+{"epoch": 92, "prompt": "A cardboard box with \"RAVEN\" stamped on the side", "target": "RAVEN"}
+{"epoch": 92, "prompt": "A birthday cake with \"planet daisy juice\" written in icing", "target": "planet daisy juice"}
+{"epoch": 92, "prompt": "A birthday cake with \"Ferry Red\" written in icing", "target": "Ferry Red"}
+{"epoch": 92, "prompt": "A wooden signpost in a forest with the words \"YACHT REEF\" carved into it", "target": "YACHT REEF"}
+{"epoch": 92, "prompt": "A food truck with \"storm radar fossil parrot\" painted on its side", "target": "storm radar fossil parrot"}
+{"epoch": 92, "prompt": "A chalkboard in a classroom with \"Pepper Cafe Xenon Noodle Umber\" written in white chalk", "target": "Pepper Cafe Xenon Noodle Umber"}
+{"epoch": 93, "prompt": "A subway station wall with a tiled sign reading \"lotus\"", "target": "lotus"}
+{"epoch": 93, "prompt": "A movie poster with the title \"Ladder\" in bold letters", "target": "Ladder"}
+{"epoch": 93, "prompt": "A wooden signpost in a forest with the words \"PLANET\" carved into it", "target": "PLANET"}
+{"epoch": 93, "prompt": "A hardcover book lying on a table with the title \"jewel karma queen\" on its cover", "target": "jewel karma queen"}
+{"epoch": 93, "prompt": "Graffiti on a brick wall spelling \"Slate Book\"", "target": "Slate Book"}
+{"epoch": 93, "prompt": "A whiteboard in an office with \"ORANGE DESERT HILL\" written in blue marker", "target": "ORANGE DESERT HILL"}
+{"epoch": 93, "prompt": "A food truck with \"302 feather grand noble olive\" painted on its side", "target": "302 feather grand noble olive"}
+{"epoch": 93, "prompt": "A glass bottle with a paper label that says \"Juice Epoch Gold Snow\"", "target": "Juice Epoch Gold Snow"}
+{"epoch": 94, "prompt": "A subway station wall with a tiled sign reading \"quiver\"", "target": "quiver"}
+{"epoch": 94, "prompt": "A road sign beside a highway that says \"Hill\"", "target": "Hill"}
+{"epoch": 94, "prompt": "A glass bottle with a paper label that says \"VISTA\"", "target": "VISTA"}
+{"epoch": 94, "prompt": "A birthday cake with \"tulip zone\" written in icing", "target": "tulip zone"}
+{"epoch": 94, "prompt": "A coffee mug on a desk with \"Free Yogurt Almond\" printed on its side", "target": "Free Yogurt Almond"}
+{"epoch": 94, "prompt": "A protest banner held by a crowd that reads \"FALCON ELM\"", "target": "FALCON ELM"}
+{"epoch": 94, "prompt": "A vintage postcard with \"party jasper yonder lemon night\" printed along the top", "target": "party jasper yonder lemon night"}
+{"epoch": 94, "prompt": "A newspaper front page with the headline \"Club 944 Water Mirth\"", "target": "Club 944 Water Mirth"}
+{"epoch": 95, "prompt": "A movie poster with the title \"yacht\" in bold letters", "target": "yacht"}
+{"epoch": 95, "prompt": "A chalkboard in a classroom with \"Wind\" written in white chalk", "target": "Wind"}
+{"epoch": 95, "prompt": "A baseball cap embroidered with \"WHISTLE\"", "target": "WHISTLE"}
+{"epoch": 95, "prompt": "A whiteboard in an office with \"north light 930\" written in blue marker", "target": "north light 930"}
+{"epoch": 95, "prompt": "A newspaper front page with the headline \"Silver Red\"", "target": "Silver Red"}
+{"epoch": 95, "prompt": "A vintage postcard with \"EAST WILLOW\" printed along the top", "target": "EAST WILLOW"}
+{"epoch": 95, "prompt": "A wooden door with a brass plate engraved with \"yogurt fossil vapor club news river\"", "target": "yogurt fossil vapor club news river"}
+{"epoch": 95, "prompt": "A vintage postcard with \"Green Basket West Happy Yield Salon\" printed along the top", "target": "Green Basket West Happy Yield Salon"}
+{"epoch": 96, "prompt": "A birthday cake with \"ocean\" written in icing", "target": "ocean"}
+{"epoch": 96, "prompt": "A cardboard box with \"Feather\" stamped on the side", "target": "Feather"}
+{"epoch": 96, "prompt": "A cardboard box with \"GRAND\" stamped on the side", "target": "GRAND"}
+{"epoch": 96, "prompt": "A hardcover book lying on a table with the title \"feather park\" on its cover", "target": "feather park"}
+{"epoch": 96, "prompt": "A street billboard that reads \"Young Button Whistle\" against a blue sky", "target": "Young Button Whistle"}
+{"epoch": 96, "prompt": "A road sign beside a highway that says \"NIGHT HILL\"", "target": "NIGHT HILL"}
+{"epoch": 96, "prompt": "A road sign beside a highway that says \"silver igloo wheat grand\"", "target": "silver igloo wheat grand"}
+{"epoch": 96, "prompt": "A whiteboard in an office with \"Omega Zipper Elm Tunnel\" written in blue marker", "target": "Omega Zipper Elm Tunnel"}
+{"epoch": 97, "prompt": "A wooden signpost in a forest with the words \"epoch\" carved into it", "target": "epoch"}
+{"epoch": 97, "prompt": "A street billboard that reads \"Delta\" against a blue sky", "target": "Delta"}
+{"epoch": 97, "prompt": "A hardcover book lying on a table with the title \"EARTH\" on its cover", "target": "EARTH"}
+{"epoch": 97, "prompt": "A subway station wall with a tiled sign reading \"kitten ember queen\"", "target": "kitten ember queen"}
+{"epoch": 97, "prompt": "A baseball cap embroidered with \"Echo Ivory Rabbit\"", "target": "Echo Ivory Rabbit"}
+{"epoch": 97, "prompt": "A wooden signpost in a forest with the words \"LODGE ECHO RIDGE\" carved into it", "target": "LODGE ECHO RIDGE"}
+{"epoch": 97, "prompt": "A baseball cap embroidered with \"jasper glacier igloo orange willow road\"", "target": "jasper glacier igloo orange willow road"}
+{"epoch": 97, "prompt": "A white t-shirt with \"Jacket Coffee Pepper Lucky\" printed across the chest", "target": "Jacket Coffee Pepper Lucky"}
+{"epoch": 98, "prompt": "Graffiti on a brick wall spelling \"exit\"", "target": "exit"}
+{"epoch": 98, "prompt": "A road sign beside a highway that says \"Noble\"", "target": "Noble"}
+{"epoch": 98, "prompt": "A road sign beside a highway that says \"HERON\"", "target": "HERON"}
+{"epoch": 98, "prompt": "Graffiti on a brick wall spelling \"wharf rain\"", "target": "wharf rain"}
+{"epoch": 98, "prompt": "A baseball cap embroidered with \"Yogurt Exit\"", "target": "Yogurt Exit"}
+{"epoch": 98, "prompt": "A newspaper front page with the headline \"STAR LIGHT FRESH\"", "target": "STAR LIGHT FRESH"}
+{"epoch": 98, "prompt": "A chalkboard in a classroom with \"guitar wave field song daisy\" written in white chalk", "target": "guitar wave field song daisy"}
+{"epoch": 98, "prompt": "A wooden door with a brass plate engraved with \"Planet Grove Zebra Wave\"", "target": "Planet Grove Zebra Wave"}
+{"epoch": 99, "prompt": "A white t-shirt with \"basket\" printed across the chest", "target": "basket"}
+{"epoch": 99, "prompt": "A food truck with \"Jade\" painted on its side", "target": "Jade"}
+{"epoch": 99, "prompt": "A protest banner held by a crowd that reads \"KITTEN\"", "target": "KITTEN"}
+{"epoch": 99, "prompt": "A wooden signpost in a forest with the words \"yonder ember\" carved into it", "target": "yonder ember"}
+{"epoch": 99, "prompt": "A handwritten sticky note on a fridge that says \"News Farm Ocean\"", "target": "News Farm Ocean"}
+{"epoch": 99, "prompt": "A white t-shirt with \"BAKERY BISTRO\" printed across the chest", "target": "BAKERY BISTRO"}
+{"epoch": 99, "prompt": "A baseball cap embroidered with \"bamboo epoch guitar ivory young yarn\"", "target": "bamboo epoch guitar ivory young yarn"}
+{"epoch": 99, "prompt": "A neon sign that says \"Token 952 Flint Quest Opal Gold\" above a diner at night", "target": "Token 952 Flint Quest Opal Gold"}
+{"epoch": 100, "prompt": "A wooden door with a brass plate engraved with \"desert\"", "target": "desert"}
+{"epoch": 100, "prompt": "A glass bottle with a paper label that says \"Mirth\"", "target": "Mirth"}
+{"epoch": 100, "prompt": "A food truck with \"INDEX\" painted on its side", "target": "INDEX"}
+{"epoch": 100, "prompt": "A protest banner held by a crowd that reads \"heron tide\"", "target": "heron tide"}
+{"epoch": 100, "prompt": "A birthday cake with \"Tree 339 Candle\" written in icing", "target": "Tree 339 Candle"}
+{"epoch": 100, "prompt": "A storefront window with \"STAR RABBIT\" painted on the glass", "target": "STAR RABBIT"}
+{"epoch": 100, "prompt": "A coffee mug on a desk with \"kiosk song castle vista ranch\" printed on its side", "target": "kiosk song castle vista ranch"}
+{"epoch": 100, "prompt": "A storefront window with \"Ginger Rose Jelly Jewel Team\" painted on the glass", "target": "Ginger Rose Jelly Jewel Team"}
+{"epoch": 101, "prompt": "A laptop with a sticker that reads \"valley\" on its lid", "target": "valley"}
+{"epoch": 101, "prompt": "A vintage postcard with \"Tide\" printed along the top", "target": "Tide"}
+{"epoch": 101, "prompt": "A chalkboard in a classroom with \"VIVID\" written in white chalk", "target": "VIVID"}
+{"epoch": 101, "prompt": "A road sign beside a highway that says \"oyster ranch 313\"", "target": "oyster ranch 313"}
+{"epoch": 101, "prompt": "A newspaper front page with the headline \"Tunnel Maple\"", "target": "Tunnel Maple"}
+{"epoch": 101, "prompt": "A protest banner held by a crowd that reads \"VIVID LEMON URBAN\"", "target": "VIVID LEMON URBAN"}
+{"epoch": 101, "prompt": "A road sign beside a highway that says \"flint candle park delta farm\"", "target": "flint candle park delta farm"}
+{"epoch": 101, "prompt": "A birthday cake with \"Castle Flame Lake Meadow Planet Cobalt\" written in icing", "target": "Castle Flame Lake Meadow Planet Cobalt"}
+{"epoch": 102, "prompt": "A whiteboard in an office with \"north\" written in blue marker", "target": "north"}
+{"epoch": 102, "prompt": "A food truck with \"Quilt\" painted on its side", "target": "Quilt"}
+{"epoch": 102, "prompt": "A wooden door with a brass plate engraved with \"GLEAM\"", "target": "GLEAM"}
+{"epoch": 102, "prompt": "A wooden door with a brass plate engraved with \"usher button 753\"", "target": "usher button 753"}
+{"epoch": 102, "prompt": "A white t-shirt with \"South Mango\" printed across the chest", "target": "South Mango"}
+{"epoch": 102, "prompt": "A hardcover book lying on a table with the title \"FEATHER MAGNET\" on its cover", "target": "FEATHER MAGNET"}
+{"epoch": 102, "prompt": "A baseball cap embroidered with \"grand magnet zipper falcon earth\"", "target": "grand magnet zipper falcon earth"}
+{"epoch": 102, "prompt": "A hardcover book lying on a table with the title \"Game 160 Eagle Epoch Baker Oasis\" on its cover", "target": "Game 160 Eagle Epoch Baker Oasis"}
+{"epoch": 103, "prompt": "A protest banner held by a crowd that reads \"depot\"", "target": "depot"}
+{"epoch": 103, "prompt": "Graffiti on a brick wall spelling \"Cherry\"", "target": "Cherry"}
+{"epoch": 103, "prompt": "A vintage postcard with \"ROYAL\" printed along the top", "target": "ROYAL"}
+{"epoch": 103, "prompt": "A protest banner held by a crowd that reads \"lotus hill\"", "target": "lotus hill"}
+{"epoch": 103, "prompt": "A road sign beside a highway that says \"Tulip Quiet\"", "target": "Tulip Quiet"}
+{"epoch": 103, "prompt": "A handwritten sticky note on a fridge that says \"ALMOND VALLEY ZONE\"", "target": "ALMOND VALLEY ZONE"}
+{"epoch": 103, "prompt": "A whiteboard in an office with \"raven venue eagle lunar\" written in blue marker", "target": "raven venue eagle lunar"}
+{"epoch": 103, "prompt": "A laptop with a sticker that reads \"Baker Quota Star Storm Dragon\" on its lid", "target": "Baker Quota Star Storm Dragon"}
+{"epoch": 104, "prompt": "A vintage postcard with \"field\" printed along the top", "target": "field"}
+{"epoch": 104, "prompt": "A road sign beside a highway that says \"Bakery\"", "target": "Bakery"}
+{"epoch": 104, "prompt": "A food truck with \"HOPE\" painted on its side", "target": "HOPE"}
+{"epoch": 104, "prompt": "A glass bottle with a paper label that says \"image lotus wagon\"", "target": "image lotus wagon"}
+{"epoch": 104, "prompt": "A cardboard box with \"Cafe Young\" stamped on the side", "target": "Cafe Young"}
+{"epoch": 104, "prompt": "A vintage postcard with \"IVORY RADAR\" printed along the top", "target": "IVORY RADAR"}
+{"epoch": 104, "prompt": "A movie poster with the title \"exit trail lilac lodge urchin\" in bold letters", "target": "exit trail lilac lodge urchin"}
+{"epoch": 104, "prompt": "A whiteboard in an office with \"East Bloom Opera Vital Dragon\" written in blue marker", "target": "East Bloom Opera Vital Dragon"}
+{"epoch": 105, "prompt": "A hardcover book lying on a table with the title \"zonal\" on its cover", "target": "zonal"}
+{"epoch": 105, "prompt": "A road sign beside a highway that says \"Walnut\"", "target": "Walnut"}
+{"epoch": 105, "prompt": "A coffee mug on a desk with \"GLACIER\" printed on its side", "target": "GLACIER"}
+{"epoch": 105, "prompt": "A white t-shirt with \"storm meadow knack\" printed across the chest", "target": "storm meadow knack"}
+{"epoch": 105, "prompt": "A storefront window with \"Beacon Exit\" painted on the glass", "target": "Beacon Exit"}
+{"epoch": 105, "prompt": "A handwritten sticky note on a fridge that says \"IRIS QUILT\"", "target": "IRIS QUILT"}
+{"epoch": 105, "prompt": "A vintage postcard with \"vivid team union road spark\" printed along the top", "target": "vivid team union road spark"}
+{"epoch": 105, "prompt": "A baseball cap embroidered with \"Planet Lucky Tower Tunnel Rocket Jelly\"", "target": "Planet Lucky Tower Tunnel Rocket Jelly"}
+{"epoch": 106, "prompt": "A baseball cap embroidered with \"walnut\"", "target": "walnut"}
+{"epoch": 106, "prompt": "A hardcover book lying on a table with the title \"Jacket\" on its cover", "target": "Jacket"}
+{"epoch": 106, "prompt": "A baseball cap embroidered with \"OMEGA\"", "target": "OMEGA"}
+{"epoch": 106, "prompt": "A food truck with \"rocket metro\" painted on its side", "target": "rocket metro"}
+{"epoch": 106, "prompt": "A birthday cake with \"Depot Magnet Vital\" written in icing", "target": "Depot Magnet Vital"}
+{"epoch": 106, "prompt": "A protest banner held by a crowd that reads \"925 NEWS ALMOND\"", "target": "925 NEWS ALMOND"}
+{"epoch": 106, "prompt": "A handwritten sticky note on a fridge that says \"cafe garden gold book night\"", "target": "cafe garden gold book night"}
+{"epoch": 106, "prompt": "A street billboard that reads \"Zonal Tower Yellow Urban\" against a blue sky", "target": "Zonal Tower Yellow Urban"}
+{"epoch": 107, "prompt": "A hardcover book lying on a table with the title \"mist\" on its cover", "target": "mist"}
+{"epoch": 107, "prompt": "A storefront window with \"Metro\" painted on the glass", "target": "Metro"}
+{"epoch": 107, "prompt": "A food truck with \"BISTRO\" painted on its side", "target": "BISTRO"}
+{"epoch": 107, "prompt": "Graffiti on a brick wall spelling \"quest dragon yarn\"", "target": "quest dragon yarn"}
+{"epoch": 107, "prompt": "Graffiti on a brick wall spelling \"Bakery Market\"", "target": "Bakery Market"}
+{"epoch": 107, "prompt": "A street billboard that reads \"FLAME PEARL KIWI\" against a blue sky", "target": "FLAME PEARL KIWI"}
+{"epoch": 107, "prompt": "A neon sign that says \"heart 497 violet cactus\" above a diner at night", "target": "heart 497 violet cactus"}
+{"epoch": 107, "prompt": "A handwritten sticky note on a fridge that says \"Total Ribbon Token Sonic Bridge\"", "target": "Total Ribbon Token Sonic Bridge"}
+{"epoch": 108, "prompt": "A neon sign that says \"cloud\" above a diner at night", "target": "cloud"}
+{"epoch": 108, "prompt": "A white t-shirt with \"Cabin\" printed across the chest", "target": "Cabin"}
+{"epoch": 108, "prompt": "A white t-shirt with \"HARBOR\" printed across the chest", "target": "HARBOR"}
+{"epoch": 108, "prompt": "A street billboard that reads \"yellow globe\" against a blue sky", "target": "yellow globe"}
+{"epoch": 108, "prompt": "A neon sign that says \"Tide 848\" above a diner at night", "target": "Tide 848"}
+{"epoch": 108, "prompt": "A street billboard that reads \"METRO QUIET FLAME\" against a blue sky", "target": "METRO QUIET FLAME"}
+{"epoch": 108, "prompt": "A glass bottle with a paper label that says \"queen jungle yonder quick 494 world\"", "target": "queen jungle yonder quick 494 world"}
+{"epoch": 108, "prompt": "A whiteboard in an office with \"Rain Acorn Film Gold Book Light\" written in blue marker", "target": "Rain Acorn Film Gold Book Light"}
+{"epoch": 109, "prompt": "A cardboard box with \"lemon\" stamped on the side", "target": "lemon"}
+{"epoch": 109, "prompt": "A storefront window with \"Omega\" painted on the glass", "target": "Omega"}
+{"epoch": 109, "prompt": "A vintage postcard with \"QUIVER\" printed along the top", "target": "QUIVER"}
+{"epoch": 109, "prompt": "A baseball cap embroidered with \"joker zone flint\"", "target": "joker zone flint"}
+{"epoch": 109, "prompt": "A wooden signpost in a forest with the words \"Candle Rose Bird\" carved into it", "target": "Candle Rose Bird"}
+{"epoch": 109, "prompt": "A coffee mug on a desk with \"MANGO 295 ALMOND\" printed on its side", "target": "MANGO 295 ALMOND"}
+{"epoch": 109, "prompt": "A road sign beside a highway that says \"index nest book market\"", "target": "index nest book market"}
+{"epoch": 109, "prompt": "A glass bottle with a paper label that says \"Cabin Cobalt Karma Grape Ribbon\"", "target": "Cabin Cobalt Karma Grape Ribbon"}
+{"epoch": 110, "prompt": "A street billboard that reads \"ranch\" against a blue sky", "target": "ranch"}
+{"epoch": 110, "prompt": "A whiteboard in an office with \"Ranch\" written in blue marker", "target": "Ranch"}
+{"epoch": 110, "prompt": "A white t-shirt with \"DAISY\" printed across the chest", "target": "DAISY"}
+{"epoch": 110, "prompt": "A wooden door with a brass plate engraved with \"road 743\"", "target": "road 743"}
+{"epoch": 110, "prompt": "A glass bottle with a paper label that says \"Nest Rocket\"", "target": "Nest Rocket"}
+{"epoch": 110, "prompt": "A protest banner held by a crowd that reads \"MIRTH XENON\"", "target": "MIRTH XENON"}
+{"epoch": 110, "prompt": "A hardcover book lying on a table with the title \"salmon engine news ivory tide napkin\" on its cover", "target": "salmon engine news ivory tide napkin"}
+{"epoch": 110, "prompt": "A wooden signpost in a forest with the words \"Cactus Plaza Atlas Grand\" carved into it", "target": "Cactus Plaza Atlas Grand"}
+{"epoch": 111, "prompt": "A storefront window with \"jelly\" painted on the glass", "target": "jelly"}
+{"epoch": 111, "prompt": "A neon sign that says \"Umber\" above a diner at night", "target": "Umber"}
+{"epoch": 111, "prompt": "A chalkboard in a classroom with \"WHISTLE\" written in white chalk", "target": "WHISTLE"}
+{"epoch": 111, "prompt": "A laptop with a sticker that reads \"noble cherry 764\" on its lid", "target": "noble cherry 764"}
+{"epoch": 111, "prompt": "Graffiti on a brick wall spelling \"551 Wheat\"", "target": "551 Wheat"}
+{"epoch": 111, "prompt": "A glass bottle with a paper label that says \"RADAR WHEAT\"", "target": "RADAR WHEAT"}
+{"epoch": 111, "prompt": "A vintage postcard with \"star cinema 852 fish wharf\" printed along the top", "target": "star cinema 852 fish wharf"}
+{"epoch": 111, "prompt": "A newspaper front page with the headline \"Forest Basket Magnet Park Quiver\"", "target": "Forest Basket Magnet Park Quiver"}
+{"epoch": 112, "prompt": "A neon sign that says \"spark\" above a diner at night", "target": "spark"}
+{"epoch": 112, "prompt": "A newspaper front page with the headline \"Raven\"", "target": "Raven"}
+{"epoch": 112, "prompt": "A protest banner held by a crowd that reads \"GREEN\"", "target": "GREEN"}
+{"epoch": 112, "prompt": "A neon sign that says \"ultra karma\" above a diner at night", "target": "ultra karma"}
+{"epoch": 112, "prompt": "A coffee mug on a desk with \"West Vista Film\" printed on its side", "target": "West Vista Film"}
+{"epoch": 112, "prompt": "A hardcover book lying on a table with the title \"ROCKET GARDEN\" on its cover", "target": "ROCKET GARDEN"}
+{"epoch": 112, "prompt": "A storefront window with \"ferry globe drift epoch arrow\" painted on the glass", "target": "ferry globe drift epoch arrow"}
+{"epoch": 112, "prompt": "A food truck with \"Magnet Rabbit Elm Pixel Globe\" painted on its side", "target": "Magnet Rabbit Elm Pixel Globe"}
+{"epoch": 113, "prompt": "A food truck with \"index\" painted on its side", "target": "index"}
+{"epoch": 113, "prompt": "A handwritten sticky note on a fridge that says \"Hotel\"", "target": "Hotel"}
+{"epoch": 113, "prompt": "A protest banner held by a crowd that reads \"SUNSET\"", "target": "SUNSET"}
+{"epoch": 113, "prompt": "A food truck with \"dragon iris\" painted on its side", "target": "dragon iris"}
+{"epoch": 113, "prompt": "A vintage postcard with \"Almond Prism Bistro\" printed along the top", "target": "Almond Prism Bistro"}
+{"epoch": 113, "prompt": "A wooden door with a brass plate engraved with \"MOTEL SONIC JADE\"", "target": "MOTEL SONIC JADE"}
+{"epoch": 113, "prompt": "A cardboard box with \"zesty tide violet vivid thunder\" stamped on the side", "target": "zesty tide violet vivid thunder"}
+{"epoch": 113, "prompt": "A subway station wall with a tiled sign reading \"Kiwi Engine Trail Breeze Field Oasis\"", "target": "Kiwi Engine Trail Breeze Field Oasis"}
+{"epoch": 114, "prompt": "A coffee mug on a desk with \"kelp\" printed on its side", "target": "kelp"}
+{"epoch": 114, "prompt": "A wooden door with a brass plate engraved with \"Heron\"", "target": "Heron"}
+{"epoch": 114, "prompt": "A glass bottle with a paper label that says \"DAISY\"", "target": "DAISY"}
+{"epoch": 114, "prompt": "A newspaper front page with the headline \"falcon thunder beacon\"", "target": "falcon thunder beacon"}
+{"epoch": 114, "prompt": "A wooden signpost in a forest with the words \"Night Salon\" carved into it", "target": "Night Salon"}
+{"epoch": 114, "prompt": "A newspaper front page with the headline \"OPERA GRAND RADAR\"", "target": "OPERA GRAND RADAR"}
+{"epoch": 114, "prompt": "A storefront window with \"856 team north love\" painted on the glass", "target": "856 team north love"}
+{"epoch": 114, "prompt": "A wooden door with a brass plate engraved with \"Depot Home Young Quota Road\"", "target": "Depot Home Young Quota Road"}
+{"epoch": 115, "prompt": "A wooden signpost in a forest with the words \"union\" carved into it", "target": "union"}
+{"epoch": 115, "prompt": "A laptop with a sticker that reads \"Koala\" on its lid", "target": "Koala"}
+{"epoch": 115, "prompt": "A newspaper front page with the headline \"DEPOT\"", "target": "DEPOT"}
+{"epoch": 115, "prompt": "A protest banner held by a crowd that reads \"hill ginger pixel\"", "target": "hill ginger pixel"}
+{"epoch": 115, "prompt": "A handwritten sticky note on a fridge that says \"13 Yogurt Planet\"", "target": "13 Yogurt Planet"}
+{"epoch": 115, "prompt": "A whiteboard in an office with \"DRIFT PRISM GUITAR\" written in blue marker", "target": "DRIFT PRISM GUITAR"}
+{"epoch": 115, "prompt": "A street billboard that reads \"news velvet tulip wave engine market\" against a blue sky", "target": "news velvet tulip wave engine market"}
+{"epoch": 115, "prompt": "A whiteboard in an office with \"Frost Kiosk Fossil Heron Glacier\" written in blue marker", "target": "Frost Kiosk Fossil Heron Glacier"}
+{"epoch": 116, "prompt": "A road sign beside a highway that says \"young\"", "target": "young"}
+{"epoch": 116, "prompt": "A food truck with \"Noodle\" painted on its side", "target": "Noodle"}
+{"epoch": 116, "prompt": "A glass bottle with a paper label that says \"LILAC\"", "target": "LILAC"}
+{"epoch": 116, "prompt": "Graffiti on a brick wall spelling \"prism vista exit\"", "target": "prism vista exit"}
+{"epoch": 116, "prompt": "A street billboard that reads \"Yellow Desert Prism\" against a blue sky", "target": "Yellow Desert Prism"}
+{"epoch": 116, "prompt": "A birthday cake with \"THUNDER ENGINE\" written in icing", "target": "THUNDER ENGINE"}
+{"epoch": 116, "prompt": "A vintage postcard with \"yacht atlas zipper hill koala queen\" printed along the top", "target": "yacht atlas zipper hill koala queen"}
+{"epoch": 116, "prompt": "Graffiti on a brick wall spelling \"Meadow Jasper Ocean Wave Quest\"", "target": "Meadow Jasper Ocean Wave Quest"}
+{"epoch": 117, "prompt": "A wooden door with a brass plate engraved with \"market\"", "target": "market"}
+{"epoch": 117, "prompt": "A laptop with a sticker that reads \"Dune\" on its lid", "target": "Dune"}
+{"epoch": 117, "prompt": "A wooden signpost in a forest with the words \"LODGE\" carved into it", "target": "LODGE"}
+{"epoch": 117, "prompt": "A food truck with \"611 cloud\" painted on its side", "target": "611 cloud"}
+{"epoch": 117, "prompt": "A hardcover book lying on a table with the title \"Noodle Arrow Time\" on its cover", "target": "Noodle Arrow Time"}
+{"epoch": 117, "prompt": "A wooden signpost in a forest with the words \"WIND RED\" carved into it", "target": "WIND RED"}
+{"epoch": 117, "prompt": "A subway station wall with a tiled sign reading \"queen ladder spark valley\"", "target": "queen ladder spark valley"}
+{"epoch": 117, "prompt": "A birthday cake with \"Olive Yield Castle Vapor Pepper\" written in icing", "target": "Olive Yield Castle Vapor Pepper"}
+{"epoch": 118, "prompt": "A road sign beside a highway that says \"sunny\"", "target": "sunny"}
+{"epoch": 118, "prompt": "A wooden door with a brass plate engraved with \"Maple\"", "target": "Maple"}
+{"epoch": 118, "prompt": "A glass bottle with a paper label that says \"JOKER\"", "target": "JOKER"}
+{"epoch": 118, "prompt": "A protest banner held by a crowd that reads \"231 ridge queen\"", "target": "231 ridge queen"}
+{"epoch": 118, "prompt": "A laptop with a sticker that reads \"Entry Vital\" on its lid", "target": "Entry Vital"}
+{"epoch": 118, "prompt": "A baseball cap embroidered with \"NURSE WEST STAR\"", "target": "NURSE WEST STAR"}
+{"epoch": 118, "prompt": "A storefront window with \"film grape vivid glacier ranch drift\" painted on the glass", "target": "film grape vivid glacier ranch drift"}
+{"epoch": 118, "prompt": "A glass bottle with a paper label that says \"Button Zipper Flame Desert\"", "target": "Button Zipper Flame Desert"}
+{"epoch": 119, "prompt": "A newspaper front page with the headline \"index\"", "target": "index"}
+{"epoch": 119, "prompt": "A coffee mug on a desk with \"Tree\" printed on its side", "target": "Tree"}
+{"epoch": 119, "prompt": "A storefront window with \"HEART\" painted on the glass", "target": "HEART"}
+{"epoch": 119, "prompt": "A protest banner held by a crowd that reads \"zone honey\"", "target": "zone honey"}
+{"epoch": 119, "prompt": "A street billboard that reads \"Open Yonder\" against a blue sky", "target": "Open Yonder"}
+{"epoch": 119, "prompt": "A street billboard that reads \"VIOLET CLOUD\" against a blue sky", "target": "VIOLET CLOUD"}
+{"epoch": 119, "prompt": "A handwritten sticky note on a fridge that says \"heart ultra daisy button tree oasis\"", "target": "heart ultra daisy button tree oasis"}
+{"epoch": 119, "prompt": "A neon sign that says \"Eagle 95 Time Candle Lodge Arrow\" above a diner at night", "target": "Eagle 95 Time Candle Lodge Arrow"}
