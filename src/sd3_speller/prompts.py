@@ -129,15 +129,23 @@ def split_vocabulary(seed: int = 0) -> tuple[list[str], list[str]]:
     return words[:cut], words[cut:]
 
 
-def build_suite(split: str, n: int, seed: int = 0, digit_rate: float = 0.2) -> list[TextPrompt]:
+def build_suite(
+    split: str,
+    n: int,
+    seed: int = 0,
+    digit_rate: float = 0.2,
+    lengths: Sequence[str] = tuple(LENGTH_BUCKETS),
+) -> list[TextPrompt]:
     """Build unique prompts for a split, balanced over length and casing.
 
     Args:
         split: "train" or "test". Each has its own words and scene templates.
         n: Number of prompts.
-        seed: Seed of the vocabulary split and of the sampling.
+        seed: Seed of the sampling. The words are split the same way for every
+            seed, so a training prompt never has a test word.
         digit_rate: Share of multi-word targets where one word is replaced by a
             number from 1 to 999.
+        lengths: Text lengths to use, in equal shares.
 
     Returns:
         The prompts, in a fixed order.
@@ -150,10 +158,10 @@ def build_suite(split: str, n: int, seed: int = 0, digit_rate: float = 0.2) -> l
     if n < 0:
         raise ValueError("n must be non-negative")
 
-    train_vocabulary, test_vocabulary = split_vocabulary(seed)
+    train_vocabulary, test_vocabulary = split_vocabulary()
     vocabulary = train_vocabulary if split == "train" else test_vocabulary
     templates = TRAIN_TEMPLATES if split == "train" else TEST_TEMPLATES
-    cells = [(length, casing) for length in LENGTH_BUCKETS for casing in CASINGS]
+    cells = [(length, casing) for length in lengths for casing in CASINGS]
     rng = _rng(seed, split)
 
     seen = set()

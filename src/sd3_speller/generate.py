@@ -3,7 +3,7 @@ import hashlib
 import json
 import subprocess
 import time
-from collections.abc import Sequence
+from collections.abc import Callable, Sequence
 from dataclasses import asdict, dataclass
 from importlib.metadata import version
 from pathlib import Path
@@ -27,6 +27,10 @@ class GenConfig:
         batch_size: Images generated per pipeline call.
         adapter: SHA-256 of the LoRA weights loaded into the transformer,
             None for the base model.
+        adapter_scale: Strength of the adapter, 1 is the trained one and
+            None means 1.
+        adapter_steps: The adapter works only on this many first steps and
+            the base model finishes the image. None is every step.
     """
 
     model: str = "stabilityai/stable-diffusion-3.5-medium"
@@ -36,6 +40,8 @@ class GenConfig:
     seed: int = 0
     batch_size: int = 4
     adapter: str | None = None
+    adapter_scale: float | None = None
+    adapter_steps: int | None = None
 
 
 def prompt_seed(seed: int, prompt_id: str) -> int:
@@ -68,6 +74,8 @@ def load_pipeline(config: GenConfig, device: str, lora: Path | None = None) -> D
     pipe = DiffusionPipeline.from_pretrained(config.model, dtype=dtype)
     if lora is not None:
         pipe.load_lora_weights(lora)
+        if config.adapter_scale is not None:
+            pipe.transformer.set_adapters(pipe.transformer.active_adapters(), config.adapter_scale)
     pipe.set_progress_bar_config(disable=True)
     return pipe.to(device)
 
@@ -112,6 +120,43 @@ def check_config(config: GenConfig, out_dir: Path) -> None:
         path.write_text(json.dumps(wanted, indent=2) + "\n", encoding="utf-8")
 
 
+def adapter_on_first_steps(count: int) -> Callable[..., dict]:
+    """Build a pipeline callback that switches the adapter off early.
+
+    Args:
+        count: Number of first steps the adapter works on.
+
+    Returns:
+        A function for callback_on_step_end. After the last step it switches
+        the adapter on again, so the next image starts with it.
+
+    Raises:
+        ValueError: The count is below 1. Without the adapter on any step
+            this is the base model.
+    """
+    if count < 1:
+        raise ValueError(f"the adapter needs at least one step, got {count}")
+
+    def after_step(pipe: DiffusionPipeline, step: int, timestep: torch.Tensor, _: dict) -> dict:
+        """Switch the adapter after a step.
+
+        Args:
+            pipe: The running pipeline.
+            step: Index of the step that has just ended.
+            timestep: Timestep of that step.
+
+        Returns:
+            An empty dict: no tensors are replaced.
+        """
+        if step + 1 == pipe.num_timesteps:
+            pipe.transformer.enable_lora()
+        elif step + 1 == count:
+            pipe.transformer.disable_lora()
+        return {}
+
+    return after_step
+
+
 def generate(
     config: GenConfig, prompts: Sequence[TextPrompt], out_dir: Path, pipe: DiffusionPipeline
 ) -> int:
@@ -138,11 +183,16 @@ def generate(
     check_config(config, out_dir)
     done = {row["id"] for row in read_manifest(out_dir)}
     todo = [prompt for prompt in prompts if prompt.id not in done]
+    extra = {}
+    if config.adapter_steps is not None:
+        extra["callback_on_step_end"] = adapter_on_first_steps(config.adapter_steps)
 
     with (out_dir / "manifest.jsonl").open("a", encoding="utf-8") as handle:
         for start in range(0, len(todo), config.batch_size):
             batch = todo[start : start + config.batch_size]
             seeds = [prompt_seed(config.seed, prompt.id) for prompt in batch]
+            if config.adapter_steps is not None:
+                pipe.transformer.enable_lora()
             began = time.perf_counter()
             images = pipe(
                 prompt=[prompt.prompt for prompt in batch],
@@ -151,6 +201,7 @@ def generate(
                 height=config.size,
                 width=config.size,
                 generator=[torch.Generator("cpu").manual_seed(seed) for seed in seeds],
+                **extra,
             ).images
             seconds = (time.perf_counter() - began) / len(batch)
             for prompt, seed, image in zip(batch, seeds, images, strict=True):
@@ -196,9 +247,15 @@ def main(argv: Sequence[str] | None = None) -> None:
     parser.add_argument("--seed", type=int, default=GenConfig.seed)
     parser.add_argument("--batch-size", type=int, default=GenConfig.batch_size)
     parser.add_argument("--lora", type=Path, help="LoRA weights to load into the transformer")
+    parser.add_argument("--lora-scale", type=float, help="strength of the LoRA, default: 1")
+    parser.add_argument("--lora-steps", type=int, help="use the LoRA only on the first N steps")
     parser.add_argument("--limit", type=int, help="only the first N prompts")
     parser.add_argument("--device", help="cuda or cpu, default: cuda if there is one")
     args = parser.parse_args(argv)
+    if args.lora is None and (args.lora_scale is not None or args.lora_steps is not None):
+        parser.error("--lora-scale and --lora-steps need --lora")
+    if args.lora_steps is not None and not 0 < args.lora_steps <= args.steps:
+        parser.error("--lora-steps must be between 1 and --steps")
 
     device = args.device or ("cuda" if torch.cuda.is_available() else "cpu")
     config = GenConfig(
@@ -209,6 +266,8 @@ def main(argv: Sequence[str] | None = None) -> None:
         seed=args.seed,
         batch_size=args.batch_size,
         adapter=hashlib.sha256(args.lora.read_bytes()).hexdigest() if args.lora else None,
+        adapter_scale=args.lora_scale,
+        adapter_steps=args.lora_steps,
     )
     pipe = load_pipeline(config, device, args.lora)
     on_gpu = device == "cuda"

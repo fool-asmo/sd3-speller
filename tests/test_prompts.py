@@ -48,11 +48,12 @@ def test_build_is_deterministic(split):
     assert build_suite(split, 90, seed=3) != build_suite(split, 90, seed=4)
 
 
-def test_targets_use_only_their_split_vocabulary():
-    train_vocabulary, test_vocabulary = map(set, split_vocabulary(seed=0))
-    for item in build_suite("train", 450, seed=0):
+@pytest.mark.parametrize("seed", [0, 1, 1000])
+def test_targets_use_only_their_split_vocabulary(seed):
+    train_vocabulary, test_vocabulary = map(set, split_vocabulary())
+    for item in build_suite("train", 450, seed=seed):
         assert set(_words(item.target)) <= train_vocabulary
-    for item in build_suite("test", 450, seed=0):
+    for item in build_suite("test", 450, seed=seed):
         assert set(_words(item.target)) <= test_vocabulary
 
 
@@ -87,6 +88,12 @@ def test_suite_is_balanced_over_length_and_casing():
     counts = Counter((item.length, item.casing) for item in build_suite("test", 450, seed=0))
     assert set(counts) == {(length, casing) for length in LENGTH_BUCKETS for casing in CASINGS}
     assert set(counts.values()) == {50}
+
+
+def test_suite_can_leave_out_a_length():
+    counts = Counter(item.length for item in build_suite("train", 90, lengths=("medium", "long")))
+    assert set(counts) == {"medium", "long"}
+    assert abs(counts["medium"] - counts["long"]) <= len(CASINGS)
 
 
 def test_digit_rate_bounds():

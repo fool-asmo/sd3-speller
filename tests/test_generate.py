@@ -4,7 +4,14 @@ from types import SimpleNamespace
 import pytest
 from PIL import Image
 
-from sd3_speller.generate import GenConfig, generate, prompt_seed, read_manifest
+from sd3_speller.generate import (
+    GenConfig,
+    adapter_on_first_steps,
+    generate,
+    main,
+    prompt_seed,
+    read_manifest,
+)
 from sd3_speller.prompts import build_suite
 
 
@@ -93,3 +100,19 @@ def test_base_and_adapter_images_cannot_share_a_folder(tmp_path):
         generate(GenConfig(size=32), prompts, tmp_path / "tuned", FakePipe())
     with pytest.raises(ValueError, match="was started with"):
         generate(GenConfig(size=32, adapter="abd"), prompts, tmp_path / "tuned", FakePipe())
+
+
+def test_adapter_settings_are_checked(tmp_path):
+    with pytest.raises(ValueError, match="at least one step"):
+        adapter_on_first_steps(0)
+    with pytest.raises(SystemExit):
+        main(["--prompts", "none.jsonl", "--out", str(tmp_path), "--lora-scale", "0.5"])
+
+
+def test_adapter_strength_is_part_of_the_config(tmp_path):
+    prompts = build_suite("test", 4, seed=0)
+    generate(GenConfig(size=32, adapter="abc"), prompts[:2], tmp_path, FakePipe())
+    with pytest.raises(ValueError, match="was started with"):
+        generate(
+            GenConfig(size=32, adapter="abc", adapter_scale=0.5), prompts, tmp_path, FakePipe()
+        )

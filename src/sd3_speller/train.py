@@ -1,6 +1,7 @@
 import argparse
 import hashlib
 import json
+import math
 import time
 from collections.abc import Callable, Iterator, Sequence
 from concurrent.futures import Future, ThreadPoolExecutor
@@ -12,15 +13,18 @@ import torch
 from diffusers import DiffusionPipeline, StableDiffusion3Pipeline
 from diffusers.training_utils import cast_training_params
 from peft import LoraConfig
-from peft.utils import get_peft_model_state_dict
+from peft.utils import get_peft_model_state_dict, set_peft_model_state_dict
 from PIL import Image
 
+from sd3_speller.branches import grow_branches
+from sd3_speller.credit import Reading, credit_maps, read_words, tilt_loss
 from sd3_speller.evaluate import score_run, summarize
 from sd3_speller.generate import GenConfig, code_version, generate, load_pipeline, read_manifest
 from sd3_speller.grpo import group_advantages, grpo_loss, kl_to_reference
-from sd3_speller.judges import Judge, load_judges
+from sd3_speller.judges import Judge, LineReader, load_judges, paddle_lines
+from sd3_speller.merge import ALPHA, RANK, read_adapter
 from sd3_speller.metrics import edit_distance, official_reward
-from sd3_speller.prompts import TextPrompt, build_suite, read_jsonl
+from sd3_speller.prompts import LENGTH_BUCKETS, TextPrompt, build_suite, read_jsonl
 from sd3_speller.sampling import (
     Trajectory,
     condition,
@@ -42,7 +46,7 @@ LORA_TARGETS = [
     "attn.to_v",
 ]
 
-RewardFn = Callable[[list[Image.Image], list[TextPrompt]], list[float]]
+RewardFn = Callable[[list[Image.Image], list[TextPrompt]], list[float] | list[Reading]]
 
 
 @dataclass(frozen=True)
@@ -65,6 +69,7 @@ class TrainConfig:
         size: Image height and width in pixels.
         noise_level: Noise scale of the SDE sampler.
         groups: Prompts per epoch.
+        lengths: Text lengths of the training prompts, in equal shares.
         group_size: Images per prompt.
         batch_size: Images per transformer call, the same for sampling and training.
         updates_per_epoch: Optimizer steps per epoch. Gradients are accumulated in between.
@@ -73,10 +78,32 @@ class TrainConfig:
         advantage_clip: Advantages are clipped to this absolute value.
         beta: Weight of the KL penalty to the base model. 0 turns it off.
         reward: Training reward, a key of REWARDS.
+        credit: "image" is GRPO, where one reward judges the whole image.
+            "word" judges every word in its own place and keeps the rest of
+            the image near the base model. It draws group_size images that
+            differ in the noise of one step, any of the first train_steps but
+            the very first. The noise_level, clip, beta, reward and
+            updates_per_epoch settings are for "image" only.
+        temperature: With credit "word", how much score is worth moving away
+            from the base model where the image has text.
+        hold: The same for the rest of the image, where no score is given.
+            A high value keeps the scene as the base model draws it.
+        strict_case: With credit "word", a word in the wrong case loses the
+            half of its score that is for whole words.
+        extra_weight: With credit "word", how much letters nobody asked for
+            count against an image.
+        init_lora: Adapter file to start from. It has to have the rank and
+            alpha of the settings. The model is still held near the base model
+            and not near this adapter.
+        finish: With credit "word", sampling steps after the one with the noise.
         lora_rank: LoRA rank.
         lora_alpha: LoRA alpha.
         epochs: Number of epochs.
         eval_every: Evaluate and save the adapter every this many epochs.
+        eval_first: Evaluate before the first update too. This is the base
+            model, so it can be skipped if its results are already there.
+        eval_last: Evaluate after the last update too. It can be skipped if a
+            larger evaluation follows.
         eval_steps: Sampling steps at evaluation, with the ODE sampler.
         seed: Base seed for prompts and noise.
     """
@@ -90,6 +117,7 @@ class TrainConfig:
     size: int = 512
     noise_level: float = 0.7
     groups: int = 48
+    lengths: tuple[str, ...] = tuple(LENGTH_BUCKETS)
     group_size: int = 24
     batch_size: int = 8
     updates_per_epoch: int = 2
@@ -98,10 +126,19 @@ class TrainConfig:
     advantage_clip: float = 5.0
     beta: float = 0.04
     reward: str = "official"
+    credit: str = "image"
+    temperature: float = 0.005
+    hold: float = 0.03
+    strict_case: bool = False
+    extra_weight: float = 0.5
+    init_lora: str | None = None
+    finish: int = 4
     lora_rank: int = 32
     lora_alpha: int = 64
     epochs: int = 10
     eval_every: int = 5
+    eval_first: bool = True
+    eval_last: bool = True
     eval_steps: int = 20
     seed: int = 0
 
@@ -170,6 +207,26 @@ def text_encoders_on(pipe: DiffusionPipeline, device: torch.device) -> Iterator[
     finally:
         for encoder in encoders:
             encoder.to("cpu")
+
+
+def load_adapter(pipe: DiffusionPipeline, path: Path) -> None:
+    """Put the weights of a saved adapter into the trainable one.
+
+    Args:
+        pipe: SD3 pipeline with the adapter.
+        path: File written by save_adapter.
+
+    Raises:
+        ValueError: The file has another rank or alpha, or other layers.
+    """
+    tensors, saved = read_adapter(path)
+    config = pipe.transformer.peft_config["default"]
+    if (saved[RANK], saved[ALPHA]) != (config.r, config.lora_alpha):
+        raise ValueError(f"{path} has rank {saved[RANK]} and alpha {saved[ALPHA]}")
+    weights = {name.removeprefix("transformer."): tensor for name, tensor in tensors.items()}
+    if weights.keys() != get_peft_model_state_dict(pipe.transformer).keys():
+        raise ValueError(f"{path} is for other layers")
+    set_peft_model_state_dict(pipe.transformer, weights)
 
 
 def save_adapter(pipe: DiffusionPipeline, folder: Path) -> None:
@@ -279,6 +336,35 @@ def ocr_reward(judge: Judge, score: Callable[[str, str], float] = official_rewar
         """
         return [
             score(prompt.target, judge(image))
+            for image, prompt in zip(images, prompts, strict=True)
+        ]
+
+    return reward
+
+
+def word_reward(read: LineReader, strict_case: bool = False) -> RewardFn:
+    """Build the reward for learning from words.
+
+    Args:
+        read: Function that finds the lines of text in an image.
+        strict_case: Passed on to read_words.
+
+    Returns:
+        A function that gives the score and the place of every word.
+    """
+
+    def reward(images: list[Image.Image], prompts: list[TextPrompt]) -> list[Reading]:
+        """Read a batch of images.
+
+        Args:
+            images: Generated images.
+            prompts: The prompt of every image.
+
+        Returns:
+            One reading per image.
+        """
+        return [
+            read_words(prompt.target, read(image), strict_case)
             for image, prompt in zip(images, prompts, strict=True)
         ]
 
@@ -429,6 +515,29 @@ def score_step(
     return log_prob, mean, std
 
 
+def take_step(
+    optimizer: torch.optim.Optimizer,
+    scaler: torch.amp.GradScaler,
+    parameters: Sequence[torch.nn.Parameter],
+) -> float:
+    """Apply the accumulated gradient and clear it.
+
+    Args:
+        optimizer: Optimizer over the adapter weights.
+        scaler: Gradient scaler for half precision.
+        parameters: The adapter weights.
+
+    Returns:
+        Norm of the gradient before it is clipped.
+    """
+    scaler.unscale_(optimizer)
+    norm = torch.nn.utils.clip_grad_norm_(parameters, 1.0).item()
+    scaler.step(optimizer)
+    scaler.update()
+    optimizer.zero_grad()
+    return norm
+
+
 def update(
     pipe: DiffusionPipeline,
     config: TrainConfig,
@@ -493,11 +602,7 @@ def update(
             scaler.scale(loss / accumulate).backward()
             done += 1
             if done in stops:
-                scaler.unscale_(optimizer)
-                norm_sum += torch.nn.utils.clip_grad_norm_(parameters, 1.0).item()
-                scaler.step(optimizer)
-                scaler.update()
-                optimizer.zero_grad()
+                norm_sum += take_step(optimizer, scaler, parameters)
                 stepped = True
 
     return {
@@ -506,6 +611,171 @@ def update(
         "clipped": clipped_sum / total,
         "on_policy_error": on_policy_error,
         "grad_norm": norm_sum / len(stops),
+    }
+
+
+def learn_from_images(
+    pipe: DiffusionPipeline,
+    config: TrainConfig,
+    prompts: Sequence[TextPrompt],
+    cache: dict[str, torch.Tensor],
+    epoch: int,
+    reward_fn: RewardFn,
+    pool: ThreadPoolExecutor,
+    optimizer: torch.optim.Optimizer,
+    scaler: torch.amp.GradScaler,
+    parameters: Sequence[torch.nn.Parameter],
+) -> dict:
+    """One epoch of GRPO, where a reward judges the whole image.
+
+    Args:
+        pipe: SD3 pipeline with the adapter.
+        config: Training settings.
+        prompts: Prompts of the epoch.
+        cache: Result of encode_prompts for these prompts.
+        epoch: Epoch number.
+        reward_fn: Reward for a batch of images.
+        pool: Thread pool that runs the reward while sampling goes on.
+        optimizer: Optimizer over the adapter weights.
+        scaler: Gradient scaler for half precision.
+        parameters: The adapter weights.
+
+    Returns:
+        What the training log says about the epoch.
+    """
+    device = pipe.transformer.device
+    started = time.perf_counter()
+    batches = collect(pipe, config, prompts, cache, epoch, reward_fn, pool)
+    rewards = [torch.tensor(batch.rewards.result(), device=device) for batch in batches]
+    sampled = time.perf_counter()
+    advantages = group_advantages(
+        torch.cat(rewards), torch.cat([batch.groups for batch in batches])
+    ).split([len(batch.groups) for batch in batches])
+    stats = update(pipe, config, batches, cache, advantages, optimizer, scaler, parameters)
+    return {
+        "reward": torch.cat(rewards).mean().item(),
+        "rewards": [
+            [round(reward, 4) for reward in group]
+            for group in torch.cat(rewards).view(len(prompts), -1).tolist()
+        ],
+        "images": sum(len(batch.groups) for batch in batches),
+        "sample_seconds": round(sampled - started, 1),
+        "update_seconds": round(time.perf_counter() - sampled, 1),
+        **stats,
+    }
+
+
+def learn_from_words(
+    pipe: DiffusionPipeline,
+    config: TrainConfig,
+    prompts: Sequence[TextPrompt],
+    cache: dict[str, torch.Tensor],
+    epoch: int,
+    reward_fn: RewardFn,
+    pool: ThreadPoolExecutor,
+    optimizer: torch.optim.Optimizer,
+    scaler: torch.amp.GradScaler,
+    parameters: Sequence[torch.nn.Parameter],
+) -> dict:
+    """One epoch where every word is judged in its own place.
+
+    The images of a prompt share their path up to one step and part there, so
+    one transformer call per prompt is enough to learn from all of them. The
+    step moves on by one from prompt to prompt.
+
+    Args:
+        pipe: SD3 pipeline with the adapter.
+        config: Training settings.
+        prompts: Prompts of the epoch.
+        cache: Result of encode_prompts for these prompts.
+        epoch: Epoch number.
+        reward_fn: Reading of a batch of images.
+        pool: Thread pool that reads images while sampling goes on.
+        optimizer: Optimizer over the adapter weights.
+        scaler: Gradient scaler for half precision.
+        parameters: The adapter weights.
+
+    Returns:
+        What the training log says about the epoch. "moved_text" and
+        "moved_scene" are the change of the velocity against the base model,
+        relative to its size, where some image has text and in the rest.
+    """
+    device = pipe.transformer.device
+    side = config.size // pipe.vae_scale_factor
+    shape = (pipe.transformer.config.in_channels, side, side)
+    started = time.perf_counter()
+    grown, pending = [], []
+    for group, prompt in enumerate(prompts):
+        generator = torch.Generator("cpu").manual_seed(noise_seed(config.seed, epoch, prompt.id, 0))
+        branches = grow_branches(
+            pipe,
+            cache,
+            group,
+            torch.randn(1, *shape, generator=generator).to(device),
+            torch.randn(config.group_size, *shape, generator=generator).to(device),
+            step=1 + (epoch * len(prompts) + group) % (config.train_steps - 1),
+            steps=config.steps,
+            finish=config.finish,
+            guidance=config.guidance,
+            batch_size=config.batch_size,
+        )
+        images = [
+            image
+            for part in branches.final.split(config.batch_size)
+            for image in decode(pipe, part)
+        ]
+        pending.append(pool.submit(reward_fn, images, [prompt] * len(images)))
+        grown.append(branches)
+    readings = [task.result() for task in pending]
+    sampled = time.perf_counter()
+
+    sigmas = pipe.scheduler.sigmas.to(torch.float32)
+    losses, moved = [], {"text": [], "scene": []}
+    for group, (branches, read) in enumerate(zip(grown, readings, strict=True)):
+        credit, text = (
+            part.to(device)
+            for part in credit_maps(read, config.size, side, extra_weight=config.extra_weight)
+        )
+        sigma = sigmas[branches.step]
+        inputs = (
+            pipe,
+            branches.latents,
+            sigma * pipe.scheduler.config.num_train_timesteps,
+            *condition(cache, torch.tensor([group], device=device)),
+            config.guidance,
+        )
+        velocity = predict_velocity(*inputs)
+        pipe.transformer.disable_adapters()
+        with torch.no_grad():
+            base = predict_velocity(*inputs)
+        pipe.transformer.enable_adapters()
+        temperature = torch.where(text > 0, config.temperature, config.hold)
+        loss = tilt_loss(velocity, base, branches.final, credit, sigma, temperature)
+        scaler.scale(loss / velocity.numel() ** 0.5 / len(grown)).backward()
+        losses.append(loss.item())
+        change, size = ((x**2).mean(dim=(0, 1)) for x in (velocity.detach() - base, base))
+        for name, place in (("text", text > 0), ("scene", text == 0)):
+            if place.any():
+                moved[name].append((change[place].sum() / size[place].sum()).sqrt().item())
+    norm = take_step(optimizer, scaler, parameters)
+    words = [score for group in readings for reading in group for score in reading.scores]
+    return {
+        "reward": sum(words) / len(words),
+        "readings": [
+            {
+                "id": prompt.id,
+                "step": branches.step,
+                "scores": [[round(score, 3) for score in reading.scores] for reading in read],
+                "text": [reading.text for reading in read],
+            }
+            for prompt, branches, read in zip(prompts, grown, readings, strict=True)
+        ],
+        "images": sum(map(len, readings)),
+        "sample_seconds": round(sampled - started, 1),
+        "update_seconds": round(time.perf_counter() - sampled, 1),
+        "loss": sum(losses) / len(losses),
+        "grad_norm": norm,
+        **{f"moved_{name}": sum(x) / len(x) for name, x in moved.items() if x},
     }
 
 
@@ -523,6 +793,9 @@ def evaluate_adapter(
     half precision and the text in the images gets worse. The folder has the
     same layout as a baseline run, so the same tools read it.
 
+    The starting noise is the default one whatever the seed of the run is, so
+    that every run is compared with the base model on the same noise.
+
     Args:
         pipe: SD3 pipeline with the adapter.
         config: Training settings.
@@ -538,7 +811,6 @@ def evaluate_adapter(
         steps=config.eval_steps,
         guidance=config.guidance,
         size=config.size,
-        seed=config.seed,
         batch_size=config.batch_size,
     )
     with adapter_as(pipe, pipe.transformer.dtype):
@@ -562,13 +834,13 @@ def train(
     eval_prompts: Sequence[TextPrompt],
     judges: dict[str, Judge],
 ) -> None:
-    """Fine-tune the transformer's LoRA with GRPO.
+    """Fine-tune the transformer's LoRA on the rewards.
 
-    Writes config.json, one line per epoch to train_log.jsonl, an evaluation
-    folder and an adapter checkpoint every eval_every epochs, and once more
-    before the first update as the starting point. The text encoders are on
-    the device only during an evaluation, when the training prompts up to the
-    next one are encoded too, and are left on the CPU.
+    Writes config.json, one line per epoch to train_log.jsonl, and every
+    eval_every epochs, before the first update and after the last one, an
+    adapter checkpoint and an evaluation folder. The text encoders are on the
+    device only at these points, when the training prompts up to the next one
+    are encoded too, and are left on the CPU.
 
     Args:
         config: Training settings.
@@ -577,8 +849,14 @@ def train(
         reward_fn: Training reward for a batch of images.
         eval_prompts: Test prompts for the evaluations.
         judges: Judges for the evaluations.
+
+    Raises:
+        FileExistsError: The folder already has a training run in it.
+        FloatingPointError: The loss of an epoch is not a finite number.
     """
     out_dir = Path(out_dir)
+    if (out_dir / "train_log.jsonl").exists():
+        raise FileExistsError(f"{out_dir} already has a training run")
     out_dir.mkdir(parents=True, exist_ok=True)
     (out_dir / "config.json").write_text(
         json.dumps({**asdict(config), "commit": code_version()}, indent=2) + "\n", encoding="utf-8"
@@ -586,60 +864,69 @@ def train(
     device = pipe.transformer.device
     torch.manual_seed(config.seed)
     parameters = add_lora(pipe, config.lora_rank, config.lora_alpha)
+    if config.init_lora:
+        load_adapter(pipe, Path(config.init_lora))
     optimizer = torch.optim.AdamW(parameters, lr=config.learning_rate, weight_decay=1e-4)
-    scaler = torch.amp.GradScaler(device.type, enabled=device.type == "cuda")
+    scaler = torch.amp.GradScaler(
+        device.type,
+        init_scale=2.0**12 if config.credit == "word" else 2.0**16,
+        enabled=device.type == "cuda",
+    )
     began = time.perf_counter()
+    suite = build_suite(
+        "train", config.groups * config.epochs, seed=config.seed, lengths=config.lengths
+    )
+    learn = learn_from_words if config.credit == "word" else learn_from_images
     encoded = {}
 
     with ThreadPoolExecutor(max_workers=1) as pool, (out_dir / "train_log.jsonl").open("a") as log:
         for epoch in range(config.epochs + 1):
             row = {"epoch": epoch}
             tag = f"{epoch:04d}"
-            evaluating = epoch % config.eval_every == 0 or epoch == config.epochs
             training = epoch < config.epochs
-            if evaluating:
+            if epoch % config.eval_every == 0 or not training:
+                save_adapter(pipe, out_dir / "lora" / tag)
+                evaluating = config.eval_first if epoch == 0 else training or config.eval_last
                 with text_encoders_on(pipe, device):
-                    row["eval"] = evaluate_adapter(
-                        pipe, config, eval_prompts, out_dir / "eval" / tag, judges
-                    )
+                    if evaluating:
+                        row["eval"] = evaluate_adapter(
+                            pipe, config, eval_prompts, out_dir / "eval" / tag, judges
+                        )
                     for ahead in range(epoch, min(epoch + config.eval_every, config.epochs)):
-                        prompts = build_suite("train", config.groups, seed=config.seed + ahead)
+                        prompts = suite[ahead * config.groups : (ahead + 1) * config.groups]
                         cache = encode_prompts(
                             pipe, [prompt.prompt for prompt in prompts], config.guidance
                         )
                         encoded[ahead] = prompts, {key: value.cpu() for key, value in cache.items()}
-                save_adapter(pipe, out_dir / "lora" / tag)
             if training:
                 prompts, cache = encoded.pop(epoch)
                 cache = {key: value.to(device) for key, value in cache.items()}
-                started = time.perf_counter()
-                batches = collect(pipe, config, prompts, cache, epoch, reward_fn, pool)
-                rewards = [torch.tensor(batch.rewards.result(), device=device) for batch in batches]
-                sampled = time.perf_counter()
-                advantages = group_advantages(
-                    torch.cat(rewards), torch.cat([batch.groups for batch in batches])
-                ).split([len(batch.groups) for batch in batches])
-                stats = update(
-                    pipe, config, batches, cache, advantages, optimizer, scaler, parameters
-                )
+                if device.type == "cuda":
+                    torch.cuda.reset_peak_memory_stats()
                 row.update(
-                    reward=torch.cat(rewards).mean().item(),
-                    rewards=[
-                        [round(reward, 4) for reward in group]
-                        for group in torch.cat(rewards).view(len(prompts), -1).tolist()
-                    ],
-                    images=sum(len(batch.groups) for batch in batches),
-                    sample_seconds=round(sampled - started, 1),
-                    update_seconds=round(time.perf_counter() - sampled, 1),
-                    **stats,
+                    learn(
+                        pipe,
+                        config,
+                        prompts,
+                        cache,
+                        epoch,
+                        reward_fn,
+                        pool,
+                        optimizer,
+                        scaler,
+                        parameters,
+                    ),
                     adapter_size=adapter_size(pipe),
                 )
+                row["loss_scale"] = scaler.get_scale()
             row["elapsed_seconds"] = round(time.perf_counter() - began, 1)
             if device.type == "cuda":
                 row["peak_vram_gb"] = round(torch.cuda.max_memory_allocated() / 2**30, 2)
             log.write(json.dumps(row) + "\n")
             log.flush()
             print(json.dumps(row))
+            if training and not math.isfinite(row["loss"]):
+                raise FloatingPointError(f"the loss of epoch {epoch} is {row['loss']}")
 
 
 def main(argv: Sequence[str] | None = None) -> None:
@@ -655,6 +942,9 @@ def main(argv: Sequence[str] | None = None) -> None:
     parser.add_argument("--model", default=TrainConfig.model)
     parser.add_argument("--epochs", type=int, default=TrainConfig.epochs)
     parser.add_argument("--groups", type=int, default=TrainConfig.groups)
+    parser.add_argument(
+        "--lengths", nargs="+", choices=tuple(LENGTH_BUCKETS), default=TrainConfig.lengths
+    )
     parser.add_argument("--group-size", type=int, default=TrainConfig.group_size)
     parser.add_argument("--batch-size", type=int, default=TrainConfig.batch_size)
     parser.add_argument("--steps", type=int, default=TrainConfig.steps)
@@ -667,9 +957,20 @@ def main(argv: Sequence[str] | None = None) -> None:
     parser.add_argument("--size", type=int, default=TrainConfig.size)
     parser.add_argument("--beta", type=float, default=TrainConfig.beta)
     parser.add_argument("--reward", choices=sorted(REWARDS), default=TrainConfig.reward)
+    parser.add_argument("--credit", choices=("image", "word"), default=TrainConfig.credit)
+    parser.add_argument("--temperature", type=float, default=TrainConfig.temperature)
+    parser.add_argument("--hold", type=float, default=TrainConfig.hold)
+    parser.add_argument("--strict-case", action="store_true")
+    parser.add_argument("--extra-weight", type=float, default=TrainConfig.extra_weight)
+    parser.add_argument("--init-lora", help="adapter file to start from")
+    parser.add_argument("--lora-rank", type=int, default=TrainConfig.lora_rank)
+    parser.add_argument("--lora-alpha", type=int, default=TrainConfig.lora_alpha)
+    parser.add_argument("--finish", type=int, default=TrainConfig.finish)
     parser.add_argument("--learning-rate", type=float, default=TrainConfig.learning_rate)
     parser.add_argument("--updates-per-epoch", type=int, default=TrainConfig.updates_per_epoch)
     parser.add_argument("--eval-every", type=int, default=TrainConfig.eval_every)
+    parser.add_argument("--skip-first-eval", action="store_true")
+    parser.add_argument("--skip-last-eval", action="store_true")
     parser.add_argument("--eval-steps", type=int, default=TrainConfig.eval_steps)
     parser.add_argument("--seed", type=int, default=TrainConfig.seed)
     parser.add_argument("--device", help="cuda or cpu, default: cuda if there is one")
@@ -679,6 +980,7 @@ def main(argv: Sequence[str] | None = None) -> None:
         model=args.model,
         epochs=args.epochs,
         groups=args.groups,
+        lengths=tuple(args.lengths),
         group_size=args.group_size,
         batch_size=args.batch_size,
         steps=args.steps,
@@ -691,9 +993,20 @@ def main(argv: Sequence[str] | None = None) -> None:
         size=args.size,
         beta=args.beta,
         reward=args.reward,
+        credit=args.credit,
+        temperature=args.temperature,
+        hold=args.hold,
+        strict_case=args.strict_case,
+        extra_weight=args.extra_weight,
+        init_lora=args.init_lora,
+        lora_rank=args.lora_rank,
+        lora_alpha=args.lora_alpha,
+        finish=args.finish,
         learning_rate=args.learning_rate,
         updates_per_epoch=args.updates_per_epoch,
         eval_every=args.eval_every,
+        eval_first=not args.skip_first_eval,
+        eval_last=not args.skip_last_eval,
         eval_steps=args.eval_steps,
         seed=args.seed,
     )
@@ -701,7 +1014,10 @@ def main(argv: Sequence[str] | None = None) -> None:
     pipe = load_pipeline(GenConfig(model=config.model), device)
     judges = load_judges(gpu=device == "cuda")
     eval_prompts = read_jsonl(args.eval_prompts)[: args.eval_limit]
-    reward_fn = ocr_reward(judges["paddle"], REWARDS[config.reward])
+    if config.credit == "word":
+        reward_fn = word_reward(paddle_lines(), config.strict_case)
+    else:
+        reward_fn = ocr_reward(judges["paddle"], REWARDS[config.reward])
     train(config, pipe, args.out, reward_fn, eval_prompts, judges)
 
 

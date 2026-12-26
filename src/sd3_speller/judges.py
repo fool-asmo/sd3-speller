@@ -1,38 +1,66 @@
 import logging
 from collections.abc import Callable, Sequence
+from dataclasses import dataclass
 
 import numpy as np
 from PIL import Image
 
+
+@dataclass(frozen=True)
+class Line:
+    """One line of text found in an image.
+
+    Attributes:
+        text: What was read.
+        corners: The four corners in pixels, x and y each, clockwise from the
+            top left of the text.
+    """
+
+    text: str
+    corners: tuple[tuple[float, float], ...]
+
+
 Judge = Callable[[Image.Image], str]
+LineReader = Callable[[Image.Image], list[Line]]
 
 
-def paddle_judge() -> Judge:
-    """Build the PaddleOCR judge, the one used for the reward.
+def paddle_lines() -> LineReader:
+    """Build a PaddleOCR reader that keeps the place of every line.
 
     Same settings as in the official Flow-GRPO code.
 
     Returns:
-        A function that takes an image and returns the text it read.
+        A function that takes an image and returns the lines it read.
     """
     from paddleocr import PaddleOCR
 
     logging.getLogger("ppocr").setLevel(logging.ERROR)
     ocr = PaddleOCR(use_angle_cls=False, lang="en", use_gpu=False, show_log=False)
 
-    def read(image: Image.Image) -> str:
+    def read(image: Image.Image) -> list[Line]:
         """Read the text in an image.
 
         Args:
             image: Image to read.
 
         Returns:
-            The pieces of text found, joined with spaces. Empty if nothing was found.
+            The lines found, in the order PaddleOCR gives them.
         """
-        result = ocr.ocr(np.array(image), cls=False)
-        return " ".join(line[1][0] for line in result[0]) if result[0] else ""
+        found = ocr.ocr(np.array(image), cls=False)[0] or []
+        return [Line(text, tuple(map(tuple, corners))) for corners, (text, _) in found]
 
     return read
+
+
+def paddle_judge() -> Judge:
+    """Build the PaddleOCR judge, the one used for the reward.
+
+    Returns:
+        A function that takes an image and returns the text it read, the
+        lines joined with spaces. Empty if nothing was found.
+    """
+    read = paddle_lines()
+    return lambda image: " ".join(line.text for line in read(image))
 
 
 def easyocr_judge(gpu: bool = False) -> Judge:
