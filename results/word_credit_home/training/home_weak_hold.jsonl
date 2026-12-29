@@ -1,0 +1,12 @@
+{"seconds": 74.0, "step": 1.0, "loss": -10.11, "grad_norm": 3.359, "adapter_size": 0.000199, "moved_text": 0.003, "moved_scene": 0.003}
+{"seconds": 141.0, "step": 2.0, "loss": -38.21, "grad_norm": 2.765, "adapter_size": 0.000307, "moved_text": 0.067, "moved_scene": 0.033}
+{"seconds": 208.0, "step": 3.0, "loss": 4.5, "grad_norm": 6.614, "adapter_size": 0.000394, "moved_text": 0.119, "moved_scene": 0.071}
+{"seconds": 275.0, "step": 4.0, "loss": -24.53, "grad_norm": 2.228, "adapter_size": 0.000462, "moved_text": 0.115, "moved_scene": 0.071}
+{"seconds": 342.0, "step": 5.0, "loss": -9.48, "grad_norm": 2.505, "adapter_size": 0.000522, "moved_text": 0.118, "moved_scene": 0.07}
+{"seconds": 408.0, "step": 6.0, "loss": -13.06, "grad_norm": 3.143, "adapter_size": 0.000575, "moved_text": 0.149, "moved_scene": 0.111}
+{"seconds": 475.0, "step": 7.0, "loss": -75.46, "grad_norm": 2.706, "adapter_size": 0.000624, "moved_text": 0.341, "moved_scene": 0.097}
+{"seconds": 542.0, "step": 8.0, "loss": -177.59, "grad_norm": 4.29, "adapter_size": 0.00067, "moved_text": 0.476, "moved_scene": 0.159}
+{"seconds": 609.0, "step": 9.0, "loss": -74.17, "grad_norm": 4.255, "adapter_size": 0.000713, "moved_text": 0.225, "moved_scene": 0.113}
+{"seconds": 675.0, "step": 10.0, "loss": -140.96, "grad_norm": 2.867, "adapter_size": 0.000754, "moved_text": 0.331, "moved_scene": 0.142}
+{"seconds": 742.0, "step": 11.0, "loss": -201.96, "grad_norm": 3.433, "adapter_size": 0.000794, "moved_text": 0.57, "moved_scene": 0.124}
+{"seconds": 809.0, "step": 12.0, "loss": -277.18, "grad_norm": 6.298, "adapter_size": 0.000832, "moved_text": 0.453, "moved_scene": 0.148}
